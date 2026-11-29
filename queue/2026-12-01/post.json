@@ -1,0 +1,153 @@
+{
+  "fecha": "2026-12-01",
+  "hora": "20:30",
+  "tema": "Te piden «un descuentito» por mensaje: 3 respuestas para no regalar tu ganancia",
+  "pilar": "Instagram que vende",
+  "formato": "capturas de chat (copiar y pegar)",
+  "estilo": "claro",
+  "fondo": "puntos",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "«¿Me lo dejas más barato?» Si respondes que sí de puro nervio, el próximo mensaje va a ser «¿y otro poquito?». 👇\n\nCuando alguien pide descuento, muchas veces no está diciendo «no puedo pagar». Está diciendo «no sé por qué vale eso». Por eso, antes de bajar el precio, conviene contar qué incluye, ofrecer una opción más chica o pedir algo a cambio.\n\nEn el carrusel van 3 respuestas listas para copiar y adaptar a tu local.\n\n¿Cuál es la frase con la que más te piden rebaja? Cuéntamela y te armo la respuesta. 💬\n\n#negocioslocales #emprendedoreschile #maule #ventasporinstagram #atencionalcliente",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Copia y pega",
+      "title": "Te piden *un descuentito.*",
+      "size": 118,
+      "bubble": [
+        {
+          "text": "¿Me haces precio?"
+        },
+        {
+          "me": true,
+          "text": "Ya, ya…"
+        },
+        {
+          "seen": "Y ahí regalaste tu ganancia."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "ok": false,
+      "title": "Dijiste que sí *de puro nervio.*",
+      "msgs": [
+        {
+          "text": "Hola! la torta de 20 personas en cuánto me la dejas? 🙏"
+        },
+        {
+          "me": true,
+          "text": "Ya, te la dejo en $25.000 en vez de $30.000"
+        },
+        {
+          "text": "y si la retiro yo, otro poquito?"
+        }
+      ],
+      "note": "Cada «sí» abre otra rebaja.",
+      "name": "Valentina S.",
+      "avatar": "V",
+      "via": "Instagram · Mensaje directo"
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 1",
+      "title": "Defiende el precio *contando qué incluye.*",
+      "msgs": [
+        {
+          "text": "Hola! la torta de 20 personas en cuánto me la dejas? 🙏"
+        },
+        {
+          "me": true,
+          "text": "¡Hola, Valentina! Sale $30.000, hecha el mismo día y con el relleno que elijas 🎂 ¿Para qué fecha?"
+        },
+        {
+          "text": "Para el sábado 12 😍"
+        }
+      ],
+      "note": "Primero el valor. Después la fecha.",
+      "name": "Valentina S.",
+      "avatar": "V",
+      "via": "Instagram · Mensaje directo"
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 2",
+      "title": "Si insiste, *cambia el tamaño, no el precio.*",
+      "msgs": [
+        {
+          "text": "Igual está cara 😕"
+        },
+        {
+          "me": true,
+          "text": "Te entiendo 🙌 La de 12 personas sale $22.000 y es la misma receta. ¿Te sirve esa?"
+        },
+        {
+          "text": "Ya, esa me sirve"
+        }
+      ],
+      "note": "Ofrece otra opción, no una rebaja.",
+      "name": "Valentina S.",
+      "avatar": "V",
+      "via": "Instagram · Mensaje directo"
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 3",
+      "title": "Si das algo, *que sea a cambio de algo.*",
+      "msgs": [
+        {
+          "text": "Y si te encargo dos?"
+        },
+        {
+          "me": true,
+          "text": "¡Buena! Si me confirmas las dos antes del jueves, te regalo las velas y el despacho 🎉"
+        },
+        {
+          "text": "Hecho, te encargo las dos"
+        }
+      ],
+      "note": "Regala algo que te cueste poco.",
+      "name": "Valentina S.",
+      "avatar": "V",
+      "via": "Instagram · Mensaje directo"
+    },
+    {
+      "type": "steps",
+      "tag": "La fórmula",
+      "title": "Antes de bajar un precio, *pregúntate:*",
+      "items": [
+        {
+          "t": "¿Le conté lo que incluye?",
+          "d": "Muchas veces no piden rebaja: piden una razón para pagar."
+        },
+        {
+          "t": "¿Tengo una opción más chica?",
+          "d": "Mejor un producto más barato que tu producto rebajado."
+        },
+        {
+          "t": "¿Qué gano yo a cambio?",
+          "d": "Más unidades, un pedido anticipado, una reseña. Nunca gratis."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo.",
+      "body": "La próxima vez que te pidan «un descuentito», abre este carrusel antes de responder.",
+      "buttons": [
+        "🔖 Guardar para la próxima"
+      ],
+      "sticker": {
+        "e": "💬",
+        "size": 250,
+        "r": 10,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

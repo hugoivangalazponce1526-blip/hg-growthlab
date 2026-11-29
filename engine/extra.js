@@ -1,4 +1,5 @@
 // Formatos nuevos del motor (semana del 17-nov-2026): historia, chat, red flag, planes, mito/realidad, ruta.
+// Semana del 30-nov-2026: nota (app de Notas del celular con plantillas para copiar) + capa notepad.
 // Semana del 23-nov-2026: test (sí/no) + score, capa (publicación capa por capa) + igpost, semana (cuenta regresiva), guion (así… o así).
 // Se usa desde render.js:  const X = require('./extra')({ esc, md, N });
 //   X.css            -> estilos extra
@@ -168,6 +169,22 @@ body.claro .mt-r .gold{color:#E3BC52}
 .s.guion .gn-t{font-size:88px}.s.guion .gn p{font-size:46px}.s.guion .gn label{font-size:72px}.s.guion .gn>div{padding:36px 42px 42px}.s.guion .gn-n{font-size:34px}.s.guion .gn-k{font-size:30px}
 body.claro .code{font-size:40px}
 
+/* ---- nota (app de Notas del celular, plantillas para copiar) · semana del 30-nov-2026 ---- */
+.nt-k{display:flex;align-items:center;gap:16px;font:700 26px Sora;letter-spacing:3px;color:#8a8a8a;margin-bottom:22px;text-transform:uppercase}
+.nt-k b{background:#1A1A1A;color:#E3BC52;border-radius:100px;padding:10px 24px;letter-spacing:1px}
+.nt-t{font-size:70px;line-height:1.04}
+.np{background:#FFFDF7;border-radius:34px;box-shadow:0 24px 50px rgba(0,0,0,.10);border:1.5px solid rgba(26,26,26,.08);overflow:hidden;flex:none;margin-top:34px}
+.np-bar{display:flex;align-items:center;justify-content:space-between;padding:22px 32px 6px;font:600 28px Inter;color:#A8842F}
+.np-bar em{font-style:normal;font:700 22px Sora;letter-spacing:2px;background:#EBDDB5;color:#1A1A1A;padding:8px 18px;border-radius:100px}
+.np-h{font:800 46px/1.15 Sora;color:#1A1A1A;padding:10px 32px 4px;letter-spacing:-1px}
+.np-d{font:500 22px Inter;color:#9a9a9a;padding:0 32px 10px}
+.np-b{padding:6px 32px 32px;font-size:36px;line-height:1.42;color:#1A1A1A;background-image:linear-gradient(transparent calc(100% - 1.5px),rgba(201,168,76,.25) 0);background-size:100% 51px;background-position:0 7px}
+.np-b .ln{display:flex;gap:16px;align-items:baseline}
+.np-b .ck{flex:none;width:34px;height:34px;border-radius:50%;border:2.5px solid #C9A84C;transform:translateY(5px)}
+.nt-h{font-family:Caveat;font-weight:700;font-size:54px;line-height:1.05;color:#8F6F22;margin-top:28px;transform:rotate(-1.5deg);padding-left:12px}
+.s.nota .in{top:205px;bottom:90px;justify-content:center}
+.npx{position:absolute;z-index:1}
+
 `;
 
   const list = (items, cls = '') => `<ol class="sp ${cls}">${items.map((it, k) => typeof it === 'string'
@@ -179,6 +196,12 @@ body.claro .code{font-size:40px}
   const igpost = (p) => `<div class="ig"><div class="ig-h"><div class="ig-a">${esc(p.avatar || 'L')}</div><div><b>${esc(p.name || 'tulocal')}</b><span>${esc(p.place || '')}</span></div></div>
     <div class="ig-img"${p.imgh ? ` style="height:${p.imgh}px;font-size:${Math.round(p.imgh * .56)}px"` : ''}>${p.emoji || '🥧'}</div><div class="ig-ac"><span>♡</span><span>💬</span><span>➤</span><em>🔖</em></div>
     <div class="ig-c"${p.csize ? ` style="font-size:${p.csize}px"` : ''}><b>${esc(p.name || 'tulocal')}</b> ${mk(p.caption)}</div></div>`;
+
+
+  // Hoja de la app de Notas: n = {head, date, lines:[...], check:bool, copy:bool, size}
+  const notepad = n => `<div class="np"><div class="np-bar"><span>‹ Notas</span>${n.copy === false ? '' : '<em>COPIA Y PEGA</em>'}</div>
+    <div class="np-h">${md(n.head || '')}</div>${n.date ? `<div class="np-d">${esc(n.date)}</div>` : ''}
+    <div class="np-b"${n.size ? ` style="font-size:${n.size}px;background-size:100% ${Math.round(n.size * 1.42)}px"` : ''}>${(n.lines || []).map(l => `<div class="ln">${n.check ? '<i class="ck"></i>' : ''}<span>${md(l)}</span></div>`).join('')}</div></div>`;
 
   // Línea punteada que cruza la lámina y pasa por el pin de la parada.
   function route(r) {
@@ -246,6 +269,9 @@ body.claro .code{font-size:40px}
           <div class="wk-r">${esc(s.kicker || '')}<b>${esc(s.range)}</b></div></div>
           <h2 class="wk-t">${md(s.title)}</h2><ul class="list">${s.items.map(t => `<li><i>✓</i>${md(t)}</li>`).join('')}</ul>
           ${s.box ? `<div class="box"><span class="k">${esc(s.box.k)}</span>${md(s.box.text)}</div>` : ''}` };
+      case 'nota':
+        return { cls: 'nota nobot', body: `<div class="nt-k">${s.num ? `<b>${esc(s.num)}</b>` : ''}<span>${esc(s.kicker || '')}</span></div>
+          <h2 class="nt-t"${s.size ? ` style="font-size:${s.size}px"` : ''}>${md(s.title)}</h2>${notepad(s.note || {})}${s.hint ? `<div class="nt-h">${md(s.hint)}</div>` : ''}` };
       case 'guion':
         return { cls: 'guion', body: `<div class="gn-k"><b>${esc(s.scene)}</b>${s.place ? ' · ' + esc(s.place) : ''}</div><h2 class="gn-t">${md(s.title)}</h2>
           <div class="gn"><div class="no"><label>${esc(s.noLabel || 'Así…')}</label>${s.no.map(l => `<p>${md(l)}</p>`).join('')}</div>
@@ -275,6 +301,11 @@ body.claro .code{font-size:40px}
     if (s.igpost) {
       const o = s.igpost;
       html += `<div class="igx" style="left:${o.x ?? 150}px;top:${o.y ?? 620}px;width:${o.w || 780}px;transform:rotate(${o.r ?? -2}deg)">${igpost(o)}</div>`;
+      cls += ' nobot';
+    }
+    if (s.notepad) {
+      const o = s.notepad;
+      html += `<div class="npx" style="left:${o.x ?? 150}px;top:${o.y ?? 620}px;width:${o.w || 780}px;transform:rotate(${o.r ?? -2}deg)">${notepad(o)}</div>`;
       cls += ' nobot';
     }
     if (s.bubble) {

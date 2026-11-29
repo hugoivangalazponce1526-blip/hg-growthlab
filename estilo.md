@@ -141,6 +141,7 @@ Para escenas con personas: "foto estilo documental, luz natural de día, persona
 | Cuenta regresiva | Guardados. Ideal para fechas (Navidad, Fiestas Patrias) | cover foto + `semana` ×4 + `point` dark + `cta` | queue/2026-11-27 |
 | Así… o así (guion) | Envíos ("mándaselo a…"). La misma situación atendida fría y cálida | cover foto + `point` + `guion` ×3 + `steps` + `cta` con `labi` | queue/2026-11-28 |
 | Laboratorio de prompts | Guardados. Prompts para copiar con Labi en la portada | cover con `labi` + `point` + `prompt` ×3 (con `"center": true`) + `point` dark + `cta` | queue/2026-11-25 |
+| Notas del celular | Guardados. Plantillas para copiar dentro de una hoja de la app de Notas | cover con `notepad` + `point` + `nota` ×5 + `point` dark + `cta` | queue/2026-12-04 (horario de fiestas) |
 | Clásico HG (metáfora + ==resaltado==) | Sigue siendo válido, máximo 1 vez por semana | cover + point + vs + checklist + cta | queue/2026-11-06 |
 
 Otros formatos virales para ir probando (crear el tipo de slide si hace falta): "Cosas que me hubiera gustado saber antes de abrir mi local" (solo con experiencias reales que cuente Hugo), "Lo que no funcionó" (anti vitrina), transformación capa por capa de una bio o una publicación, test "¿qué tipo de local eres?", "Dato de laboratorio" de Labi.
@@ -180,3 +181,8 @@ Otros formatos virales para ir probando (crear el tipo de slide si hace falta): 
 - `semana {left, unit, kicker, range, title, items, box}`: hoja de calendario «FALTAN N SEMANAS» + checklist de la semana.
 - `guion {scene, place, title, no:[líneas], si:[líneas], noLabel, siLabel, note}`: la misma escena «Así…» (tachado, gris) «…o así» (blanca con borde dorado) + TIP.
 - Captura de fotos de ChatGPT sin carpeta Descargas: si la descarga no se puede leer, se muestra la imagen a pantalla completa en la pestaña de ChatGPT (overlay con JS, alto 985 px) y se guarda con `zoom` + `save_to_disk` (980×1225), luego se escala a 1080×1350.
+
+### Formatos nuevos del motor (semana del 30-nov-2026)
+- `nota {num, kicker, title, note, hint, size}`: hoja de la app de Notas del celular con texto para copiar. `note: {head, date, lines:[...], check, copy, size}`; `check: true` pone círculos de checklist; `copy: false` quita la etiqueta «COPIA Y PEGA»; `size` achica la letra si son muchas líneas (máx. ~7 líneas a 34 px). `hint` = nota manuscrita de abajo.
+- `notepad` (capa decorativa, sirve en la cover): la misma hoja posicionada con `x, y, w, r`. Déjala bajo el titular (y ≥ 800 si el titular ocupa 3 líneas).
+- Captura de fotos de ChatGPT cuando la carpeta Descargas no está conectada en la sesión: overlay con JS (`position:fixed`, alto = `innerHeight`, imagen arriba a la izquierda) y `zoom` con `save_to_disk` sobre la región de la imagen SIN `scale` (sale 980×1225); luego se escala a 1080×1350.

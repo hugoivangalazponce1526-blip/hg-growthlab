@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-11-30",
+  "hora": "13:00",
+  "tema": "Historia de marca: Domino's salió en la tele a decir que su pizza era mala",
+  "pilar": "Que el cliente vuelva",
+  "formato": "historia de marca",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "Una de las cadenas de pizza más grandes del mundo admitió en la tele que su pizza era mala. Y no se hundió: le fue mejor. 👇\n\nEn diciembre de 2009, Domino's tomó lo que repetían sus clientes («la masa sabe a cartón»), cambió la receta completa y lanzó comerciales mostrando esas mismas críticas. Su CEO contó después que ese día tenía un nudo en el estómago. En 2010, sus ventas subieron.\n\nLa lección sirve igual para una cafetería en Molina: la crítica que más te duele puede ser la que te devuelve clientes, si la arreglas y lo cuentas.\n\n¿Qué es lo que más te repiten tus clientes? Te leo. 👇\n\n#negocioslocales #emprendedoreschile #molina #historiasdemarca #atencionalcliente",
+  "slides": [
+    {
+      "type": "cover",
+      "serif": true,
+      "tag": "Historia de marca",
+      "title": "Domino's salió en la tele a decir que *su pizza era mala.*",
+      "size": 112,
+      "img": "img_portada.jpg",
+      "imgTop": 40
+    },
+    {
+      "type": "story",
+      "num": "01",
+      "kicker": "El problema",
+      "title": "«La masa sabe *a cartón.*»",
+      "body": "Eso decían sus clientes. Y no una vez: lo repetían **una y otra vez.**\nLa marca tenía dos caminos: hacer como que no pasaba nada, o escuchar.",
+      "sticker": {
+        "e": "📦",
+        "size": 230,
+        "r": 8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "02",
+      "kicker": "La decisión",
+      "title": "Cambiaron *la receta completa.*",
+      "body": "Masa, salsa y queso. Probaron versión tras versión hasta tener una pizza **de verdad mejor**.\nNo un ajuste chico: empezar de nuevo.",
+      "sticker": {
+        "e": "🍕",
+        "size": 230,
+        "r": -8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "03",
+      "kicker": "El anuncio",
+      "title": "Y lo contaron *con las críticas en pantalla.*",
+      "size": 112,
+      "body": "En diciembre de 2009 lanzaron comerciales con frases reales de clientes, como **«la peor excusa de pizza que he probado».**\nSalía hasta su CEO, Patrick Doyle.",
+      "sticker": {
+        "e": "📺",
+        "size": 210,
+        "r": 10,
+        "bottom": 110
+      }
+    },
+    {
+      "type": "story",
+      "num": "04",
+      "kicker": "El riesgo",
+      "title": "«Tenía un *nudo en el estómago.*»",
+      "body": "Así recordó Doyle el día que salió la campaña.\nReconocer en público que tu producto fallaba **podía salir muy mal.**",
+      "sticker": {
+        "e": "😬",
+        "size": 220,
+        "r": -6,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "05",
+      "kicker": "El resultado",
+      "title": "La gente *volvió a probar.*",
+      "body": "En 2010 sus ventas en Estados Unidos subieron.\nClientes que ya los habían descartado les dieron **otra oportunidad**, porque la marca fue honesta primero.",
+      "sticker": {
+        "e": "📈",
+        "size": 220,
+        "r": 8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Lo que puedes copiar",
+      "title": "No necesitas un comercial. Necesitas *esto:*",
+      "items": [
+        {
+          "t": "Lee las críticas sin ofenderte",
+          "d": "Si tres personas dicen lo mismo, no es mala onda: es una pista."
+        },
+        {
+          "t": "Arregla una cosa concreta",
+          "d": "El café tibio, la espera del sábado, el pan del día anterior."
+        },
+        {
+          "t": "Cuéntalo en voz alta",
+          "d": "«Nos dijeron que el café llegaba tibio. Cambiamos la máquina.» Eso trae de vuelta al que se fue."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces un local que *no lee sus reseñas*?",
+      "body": "Mándale esta historia. Capaz que la crítica que más le duele es la que lo hace crecer.",
+      "buttons": [
+        "📩 Enviársela a alguien con local"
+      ],
+      "sticker": {
+        "e": "🍕",
+        "size": 200,
+        "r": -10,
+        "right": 110,
+        "bottom": 420
+      }
+    }
+  ]
+}

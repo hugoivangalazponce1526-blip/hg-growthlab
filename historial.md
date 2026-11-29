@@ -28,3 +28,10 @@
 - 2026-11-27 · Carrusel (cuenta regresiva) · Faltan 4 semanas para Navidad: qué hacer en tu local cada semana
 - 2026-11-28 · Carrusel (así… o así) · «¿Lo de siempre?»: 3 momentos de atención que hacen volver al cliente
 - 2026-11-29 · Carrusel (clásico con metáfora) · Tu mejor equipo de fotos es una ventana: 4 trucos con el celular
+- 2026-11-30 · Carrusel (historia de marca) · Domino's salió en la tele a decir que su pizza era mala (Pizza Turnaround 2009): escucha la crítica, arregla y cuéntalo
+- 2026-12-01 · Carrusel (capturas de chat) · Te piden «un descuentito»: 3 respuestas para no regalar tu ganancia
+- 2026-12-02 · Carrusel (mito vs realidad) · 4 cosas que crees de la IA para tu local y no son tan así
+- 2026-12-03 · Carrusel (red flags con Labi) · 5 red flags en la imagen de tu anuncio antes de pagar
+- 2026-12-04 · Carrusel (notas del celular) · Horario de fiestas (8, 24, 25, 31 dic y 1 ene): dónde avisarlo, con textos para copiar
+- 2026-12-05 · Carrusel (sigue la línea) · Ya te pagó, ¿y ahora qué?: 5 paradas para que el cliente vuelva
+- 2026-12-06 · Carrusel (elige tu plan) · Te da vergüenza grabarte: tu primer Reel con plan A, B o C

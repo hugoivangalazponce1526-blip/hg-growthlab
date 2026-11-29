@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-02",
+  "hora": "13:00",
+  "tema": "Mito vs. realidad: 4 cosas que crees de la IA para tu local",
+  "pilar": "IA para tu negocio",
+  "formato": "mito vs realidad (pantalla partida)",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "«La IA no es para mí, yo tengo un local chico.» Si alguna vez lo pensaste, este carrusel es para ti. 👇\n\nLa IA no es solo para empresas grandes ni hace magia sola. Sirve para escribir más rápido una descripción, una respuesta o una oferta, siempre que le des contexto y revises lo que dice. Lo que no hace es reemplazar tu trato con el cliente: al revés, te deja más tiempo para eso.\n\nAcá van 4 mitos con su realidad. Ojo con el tercero.\n\n¿Cuál de los 4 creías? Dímelo en comentarios. 👀\n\n#negocioslocales #emprendedoreschile #maule #inteligenciaartificial #chatgpt",
+  "slides": [
+    {
+      "type": "cover",
+      "dark": true,
+      "tag": "Mito vs. realidad",
+      "title": "4 cosas que crees de la IA *y no son tan así.*",
+      "size": 118,
+      "notes": [
+        {
+          "text": "ojo con\nla número 3 👀",
+          "x": 560,
+          "y": 980,
+          "size": 76,
+          "r": -5,
+          "color": "#E3BC52"
+        }
+      ],
+      "stickers": [
+        {
+          "e": "❌",
+          "x": 110,
+          "y": 1000,
+          "size": 150,
+          "r": -12
+        },
+        {
+          "e": "✅",
+          "x": 300,
+          "y": 1110,
+          "size": 120,
+          "r": 10
+        }
+      ]
+    },
+    {
+      "type": "mito",
+      "n": 1,
+      "mito": "«La IA es para empresas grandes»",
+      "real": "Si tienes celular, *ya la puedes usar.*",
+      "extra": "ChatGPT tiene versión gratis. Sirve para escribir una descripción, una respuesta o una oferta en minutos."
+    },
+    {
+      "type": "mito",
+      "n": 2,
+      "mito": "«Se va a notar que lo escribió una máquina»",
+      "real": "Se nota cuando *no le das contexto.*",
+      "qsize": 96,
+      "extra": "Cuéntale cómo hablas, quién es tu cliente y qué vendes. Después corrige con tus palabras: el toque final es tuyo."
+    },
+    {
+      "type": "mito",
+      "n": 3,
+      "mito": "«La IA sabe todo de mi rubro»",
+      "real": "Se equivoca *con mucha seguridad.*",
+      "extra": "Puede inventar precios, leyes o datos. Úsala para escribir y ordenar ideas; los datos, revísalos tú."
+    },
+    {
+      "type": "mito",
+      "n": 4,
+      "mito": "«Si uso IA, pierdo el trato personal»",
+      "real": "Te libera tiempo *para el trato personal.*",
+      "extra": "Que te ayude con el texto de la carta. Tú quédate con saludar al cliente por su nombre."
+    },
+    {
+      "type": "cta",
+      "title": "¿Cuál de los 4 *creías?*",
+      "body": "Mándaselo a ese amigo con local que dice que la IA «no es para él».",
+      "buttons": [
+        "📩 Enviárselo a ese amigo"
+      ],
+      "sticker": {
+        "e": "📩",
+        "size": 250,
+        "r": -10,
+        "right": 110,
+        "bottom": 460
+      }
+    }
+  ]
+}

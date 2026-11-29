@@ -1,0 +1,152 @@
+{
+  "fecha": "2026-12-05",
+  "hora": "20:30",
+  "tema": "Sigue la línea: qué pasa después de que el cliente paga (5 paradas para que vuelva)",
+  "pilar": "Que el cliente vuelva",
+  "formato": "sigue la línea",
+  "estilo": "claro",
+  "fondo": "puntos",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "La venta no termina cuando el cliente paga. Ahí empieza el camino para que vuelva. Sigue la línea. 👇\n\nUna despedida con su nombre, una razón con fecha para volver, permiso para avisarle por WhatsApp, una reseña pedida en el momento justo y una pequeña sorpresa en la segunda visita. Cinco paradas, ninguna cuesta plata.\n\nLa mayoría de los locales se queda en la primera. Revisa hasta dónde llegas tú.\n\n¿En cuál parada se te escapan los clientes? Te leo. 👇\n\n#negocioslocales #emprendedoreschile #molina #fidelizaciondeclientes #clientesfrecuentes",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Sigue la línea →",
+      "title": "Ya te pagó. *¿Y ahora qué?*",
+      "size": 122,
+      "img": "img_portada.jpg",
+      "imgTop": 60,
+      "route": {
+        "px": 540,
+        "py": 1300,
+        "yout": 1120,
+        "pin": false
+      },
+      "notes": [
+        {
+          "text": "5 paradas\npara que\nvuelva 👇",
+          "x": 790,
+          "y": 800,
+          "size": 62,
+          "r": -5,
+          "color": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 1 de 5",
+      "place": "En la caja",
+      "title": "«¡Gracias, Pedro! Nos vemos.»",
+      "body": "Lo último que escucha es **lo que más recuerda.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Te despides con su nombre o con un «siguiente»?"
+      },
+      "route": {
+        "yin": 1120,
+        "px": 520,
+        "py": 1200,
+        "yout": 1060,
+        "label": "1"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 2 de 5",
+      "place": "En la bolsa",
+      "title": "Dale una razón *con fecha.*",
+      "body": "Un sello, un vale o «el jueves sale pan amasado».",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Se va sabiendo cuándo le conviene volver?"
+      },
+      "route": {
+        "yin": 1060,
+        "px": 420,
+        "py": 1220,
+        "yout": 1170,
+        "label": "2"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 3 de 5",
+      "place": "WhatsApp",
+      "title": "Pídele permiso *para avisarle.*",
+      "body": "«¿Te aviso cuando llegue lo nuevo?» Sin permiso, **es spam.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Tienes una lista de clientes que dijeron que sí?"
+      },
+      "route": {
+        "yin": 1170,
+        "px": 650,
+        "py": 1180,
+        "yout": 1090,
+        "label": "3"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 4 de 5",
+      "place": "Google",
+      "title": "Pide la reseña *cuando está contento.*",
+      "body": "Justo después de un elogio: «¿me lo dejarías en Google?»",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Tienes el link de reseñas a mano, en un QR o guardado?"
+      },
+      "route": {
+        "yin": 1090,
+        "px": 430,
+        "py": 1230,
+        "yout": 1150,
+        "label": "4"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 5 de 5",
+      "place": "La segunda visita",
+      "title": "Dale algo que *no esperaba.*",
+      "body": "Una probadita, un cafecito, un extra chico. Sin anunciarlo: **así se siente regalo.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Qué podrías regalar que te cueste poco?"
+      },
+      "route": {
+        "yin": 1150,
+        "px": 620,
+        "py": 1190,
+        "yout": 1210,
+        "label": "5"
+      }
+    },
+    {
+      "type": "ruta",
+      "end": true,
+      "stop": "Llegada",
+      "place": "Cliente de siempre",
+      "title": "Así se vuelve *cliente de siempre.*",
+      "items": [
+        "Me despido con su nombre",
+        "Le doy una razón con fecha",
+        "Tengo su permiso para avisarle",
+        "Le pido la reseña en el momento justo",
+        "Lo sorprendo en la segunda visita"
+      ],
+      "box": {
+        "k": "🔖 Guárdalo",
+        "text": "Y marca cuál de las 5 paradas te falta."
+      },
+      "route": {
+        "yin": 1210,
+        "px": 900,
+        "py": 1270,
+        "label": "★"
+      }
+    }
+  ]
+}

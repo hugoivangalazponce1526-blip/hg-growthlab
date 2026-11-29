@@ -1,0 +1,92 @@
+{
+  "fecha": "2026-12-03",
+  "hora": "20:30",
+  "tema": "Labi revisa tu anuncio: 5 red flags en la imagen antes de pagar",
+  "pilar": "Publicidad en Meta sin quemar plata",
+  "formato": "red flags con Labi",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "Antes de pagar un anuncio, mira la imagen como la vería alguien que va bajando rápido por Instagram. Si no lo detiene, la plata se va igual. 🚩\n\nLabi 🧪 revisó lo que más se repite en anuncios de locales: fotos sacadas de internet, imágenes llenas de texto, el logo gigante y el producto chico, videos que no se entienden sin sonido y anuncios que no dicen qué hacer después.\n\nNinguna se arregla con más presupuesto. Todas se arreglan antes de apretar «Publicar».\n\n¿Cuántas red flags tenía tu último anuncio? Sin vergüenza. 👇\n\n#negocioslocales #emprendedoreschile #molina #publicidadenmeta #anunciosenfacebook",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Labi revisa tu anuncio",
+      "title": "Tu anuncio tiene *1 segundo.* ¿Lo pasa?",
+      "size": 112,
+      "sub": "5 red flags antes de pagar.",
+      "labi": {
+        "pose": "sorpresa",
+        "w": 470,
+        "right": 40,
+        "bottom": 60
+      },
+      "stickers": [
+        {
+          "e": "🚩",
+          "x": 100,
+          "y": 1010,
+          "size": 200,
+          "r": -12
+        },
+        {
+          "e": "⏱️",
+          "x": 360,
+          "y": 1130,
+          "size": 120,
+          "r": 10
+        }
+      ]
+    },
+    {
+      "type": "flag",
+      "n": 1,
+      "title": "Una foto sacada de internet",
+      "body": "Si el cliente reconoce la foto «de catálogo», piensa **«esto no es real»**. Y sigue bajando.",
+      "fix": "Tu producto real, tu local, tu equipo. Con luz de ventana, el celular basta."
+    },
+    {
+      "type": "flag",
+      "n": 2,
+      "title": "Más letras que imagen",
+      "body": "En el celular, un afiche lleno de texto no se lee. **Se salta.**",
+      "fix": "Una frase corta en la imagen. El resto va en el texto del anuncio."
+    },
+    {
+      "type": "flag",
+      "n": 3,
+      "title": "Tu logo grande, tu producto chico",
+      "body": "Nadie se detiene por un logo que no conoce. Se detiene por **algo que se le antoja.**",
+      "fix": "Que el producto llene la imagen. El logo, chico en una esquina."
+    },
+    {
+      "type": "flag",
+      "n": 4,
+      "title": "No se entiende sin sonido",
+      "body": "Mucha gente ve videos con el celular en silencio. Si todo lo dices hablando, **el mensaje se pierde.**",
+      "fix": "Texto en pantalla o subtítulos desde el primer segundo."
+    },
+    {
+      "type": "flag",
+      "n": 5,
+      "title": "No dice qué hacer después",
+      "body": "Le interesó… y no sabe si escribirte, llamarte o ir. **Así que no hace nada.**",
+      "fix": "Una sola acción clara: «Escríbenos por WhatsApp» o «Te esperamos en calle…»."
+    },
+    {
+      "type": "cta",
+      "title": "¿Cuántas 🚩 tenía tu último anuncio?",
+      "body": "**0** → dale, publícalo.\n**1 o 2** → cámbialas antes de pagar.\n**3 o más** → espera y arregla primero.",
+      "buttons": [
+        "📩 Envíaselo al que «promociona» todo"
+      ],
+      "labi": {
+        "pose": "saludo",
+        "expresion": "guino",
+        "w": 270,
+        "right": 70,
+        "y": 650
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-06",
+  "hora": "13:00",
+  "tema": "Te da vergüenza grabarte: tu primer Reel con plan A, B o C",
+  "pilar": "Instagram que vende",
+  "formato": "elige tu plan",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "Si te da vergüenza grabarte, no eres el único. Y no es excusa para no hacer Reels en tu local. 👇\n\nArmé 3 planes según tu nivel de vergüenza: A, sin mostrar la cara (solo tus manos y el producto). B, con tu voz pero sin salir en cámara. C, hablando a cámara para responder una pregunta que te hacen siempre.\n\nY si no sabes qué grabar, en el carrusel hay un prompt para copiar en ChatGPT.\n\n¿Con cuál te quedas: A, B o C? Coméntalo y te digo por dónde partir. 🎬\n\n#negocioslocales #emprendedoreschile #maule #reelsinstagram #instagramparanegocios",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Elige tu plan",
+      "title": "¿Vergüenza de grabarte? *Igual haces Reels.*",
+      "size": 104,
+      "img": "img_portada.jpg",
+      "imgTop": 110
+    },
+    {
+      "type": "choose",
+      "title": "¿Cuánta vergüenza *te da?*",
+      "center": true,
+      "options": [
+        {
+          "k": "A",
+          "t": "Mucha",
+          "d": "No quiero salir en cámara"
+        },
+        {
+          "k": "B",
+          "t": "Algo",
+          "d": "Que se escuche mi voz, no mi cara"
+        },
+        {
+          "k": "C",
+          "t": "Poca",
+          "d": "Me animo a hablar a cámara"
+        }
+      ]
+    },
+    {
+      "type": "plan",
+      "letter": "A",
+      "time": "Sin mostrar la cara",
+      "title": "Que hablen *tus manos.*",
+      "items": [
+        "Graba tus manos preparando el producto, bien de cerca.",
+        "Agrega texto en pantalla: «Así se hace un…».",
+        "Ponle una canción de la biblioteca de Instagram."
+      ],
+      "box": {
+        "k": "Ojo",
+        "text": "Un proceso de 10 segundos ya es un Reel. No necesitas guion."
+      }
+    },
+    {
+      "type": "plan",
+      "letter": "B",
+      "time": "Solo tu voz",
+      "title": "Muestra el local, *cuenta tú.*",
+      "items": [
+        "Recorre el local grabando con el celular.",
+        "Encima graba tu voz: «Esto pasa a las 7 de la mañana en…».",
+        "Activa los subtítulos automáticos."
+      ],
+      "box": {
+        "k": "Por qué funciona",
+        "text": "Tu voz da confianza aunque no se vea tu cara."
+      }
+    },
+    {
+      "type": "plan",
+      "letter": "C",
+      "time": "A cámara",
+      "title": "Una pregunta, *una respuesta.*",
+      "items": [
+        "Elige una pregunta que te hacen siempre.",
+        "Respóndela en menos de 30 segundos, mirando al lente.",
+        "Graba 3 tomas y sube la que te dé menos vergüenza."
+      ],
+      "box": {
+        "k": "Por qué funciona",
+        "text": "Respondes una vez y le sirve a todos los que se lo preguntan."
+      }
+    },
+    {
+      "type": "prompt",
+      "icon": "🎬",
+      "title": "¿No sabes qué grabar?",
+      "body": "Copia esto en ChatGPT y cambia lo que va entre corchetes:",
+      "prompt": "Tengo [tipo de local] en [ciudad]. Dame 10 ideas de Reels de menos de 15 segundos que pueda grabar sin mostrar mi cara, con el texto en pantalla de cada uno."
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "El primer Reel sale feo.\n*El décimo, ya no.*",
+      "body": "Nadie te mira tan en detalle como tú.\nPublica, aprende y sigue."
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y graba *el plan A* hoy.",
+      "body": "Diez segundos de tus manos trabajando. Eso es todo para partir.",
+      "buttons": [
+        "🔖 Guardar mi plan"
+      ],
+      "sticker": {
+        "e": "🎬",
+        "size": 250,
+        "r": -10,
+        "right": 110,
+        "bottom": 460
+      }
+    }
+  ]
+}

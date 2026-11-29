@@ -1,0 +1,144 @@
+{
+  "fecha": "2026-12-04",
+  "hora": "13:00",
+  "tema": "Horario de fiestas (8, 24, 25, 31 dic y 1 ene): dónde avisarlo, con textos para copiar",
+  "pilar": "Atraer clientes al local",
+  "formato": "notas del celular (plantillas para copiar)",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-11-29T14:40:00-03:00",
+  "caption": "Nada molesta más que llegar a un local y encontrarlo cerrado sin aviso. Y en diciembre pasa harto. 👇\n\nSe vienen el martes 8 (feriado), el 24, el 25, el 31 y el 1 de enero. Si cambias tu horario, avísalo en 5 lugares: Google Maps, historias de Instagram, estado de WhatsApp, la puerta del local y una respuesta rápida.\n\nEn el carrusel van los textos listos para copiar. Solo cambia los horarios por los tuyos y listo.\n\n¿Tu local abre el 24 o cierra temprano? Cuéntame. 🎄\n\n#negocioslocales #emprendedoreschile #maule #navidad2026 #feriadoschile",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Copia y pega",
+      "title": "Llegó a tu local *y estaba cerrado.*",
+      "size": 118,
+      "notepad": {
+        "head": "Horario de fiestas 🎄",
+        "date": "Diciembre 2026",
+        "lines": [
+          "8 dic · ¿abres?",
+          "24 dic · ¿hasta qué hora?",
+          "25 dic · ¿cerrado?",
+          "31 dic y 1 ene · ¿?"
+        ],
+        "check": true,
+        "copy": false,
+        "x": 190,
+        "y": 830,
+        "w": 700,
+        "r": -3
+      }
+    },
+    {
+      "type": "point",
+      "title": "No se enoja si cierras.\nSe enoja ==si no avisas.==",
+      "body": "Avísalo en estos **5 lugares**. Los textos ya están listos."
+    },
+    {
+      "type": "nota",
+      "num": "1 de 5",
+      "kicker": "Google Maps",
+      "title": "Carga el *horario especial.*",
+      "note": {
+        "head": "Paso a paso",
+        "lines": [
+          "Abre tu Perfil de Empresa en Google",
+          "Busca «Horario especial»",
+          "Agrega cada feriado con su horario"
+        ],
+        "check": true,
+        "copy": false
+      },
+      "hint": "Así Maps no dice «abierto»\ncuando estás cerrado."
+    },
+    {
+      "type": "nota",
+      "num": "2 de 5",
+      "kicker": "Historia de Instagram",
+      "title": "Una historia *y déjala destacada.*",
+      "note": {
+        "head": "Para la historia",
+        "lines": [
+          "🎄 *Horario de fiestas*",
+          "Martes 8: 10 a 14 h",
+          "Jueves 24: hasta las 18 h",
+          "Viernes 25: cerrado",
+          "Jueves 31: hasta las 18 h",
+          "Viernes 1: cerrado",
+          "¡Encarga con tiempo! 📲"
+        ],
+        "size": 34
+      },
+      "hint": "Cambia los horarios por los tuyos."
+    },
+    {
+      "type": "nota",
+      "num": "3 de 5",
+      "kicker": "Estado de WhatsApp",
+      "title": "Tus clientes *ya te tienen ahí.*",
+      "note": {
+        "head": "Para tu estado",
+        "lines": [
+          "Hola 👋 Te cuento nuestro horario de fiestas para que no te pille:",
+          "24 y 31: hasta las 18 h. 25 y 1: cerrado.",
+          "¿Quieres encargar para el 24? Escríbeme antes del lunes 21 😉"
+        ]
+      },
+      "hint": "Súbelo de nuevo la semana del 21."
+    },
+    {
+      "type": "nota",
+      "num": "4 de 5",
+      "kicker": "La puerta del local",
+      "title": "Un cartel *que se lea desde afuera.*",
+      "note": {
+        "head": "Para imprimir",
+        "lines": [
+          "*HORARIO DE FIESTAS*",
+          "Martes 8: 10 a 14 h",
+          "24 y 31: hasta las 18 h",
+          "25 y 1: cerrado",
+          "¡Gracias por preferirnos! 🎄"
+        ]
+      },
+      "hint": "Letra grande. Nada más."
+    },
+    {
+      "type": "nota",
+      "num": "5 de 5",
+      "kicker": "Respuesta rápida",
+      "title": "Para el que *igual pregunta.*",
+      "note": {
+        "head": "Respuesta rápida: /fiestas",
+        "lines": [
+          "¡Hola! El 24 y el 31 atendemos hasta las 18 h, y el 25 y el 1 cerramos.",
+          "¿Quieres dejar tu pedido listo desde ya? 🎁"
+        ]
+      },
+      "hint": "Guárdala en WhatsApp Business\ny respóndela en 2 segundos."
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "Cerrar un feriado no te quita clientes.\n*Sorprenderlos con la puerta cerrada, sí.*"
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y cambia solo *los horarios.*",
+      "body": "Los textos ya están listos. En 10 minutos dejas todo avisado.",
+      "buttons": [
+        "🔖 Guardar las plantillas"
+      ],
+      "sticker": {
+        "e": "🎄",
+        "size": 250,
+        "r": -8,
+        "right": 110,
+        "bottom": 460
+      }
+    }
+  ]
+}
