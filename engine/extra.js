@@ -1,4 +1,5 @@
 // Formatos nuevos del motor (semana del 17-nov-2026): historia, chat, red flag, planes, mito/realidad, ruta.
+// Semana del 7-dic-2026: tipo (tarjeta de resultado para quiz «¿qué tipo de local eres?»).
 // Semana del 30-nov-2026: nota (app de Notas del celular con plantillas para copiar) + capa notepad.
 // Semana del 23-nov-2026: test (sí/no) + score, capa (publicación capa por capa) + igpost, semana (cuenta regresiva), guion (así… o así).
 // Se usa desde render.js:  const X = require('./extra')({ esc, md, N });
@@ -185,6 +186,21 @@ body.claro .code{font-size:40px}
 .s.nota .in{top:205px;bottom:90px;justify-content:center}
 .npx{position:absolute;z-index:1}
 
+/* ---- tipo (resultado de quiz «¿qué tipo de local eres?») · semana del 7-dic-2026 ---- */
+.tp-k{font:700 28px Sora;letter-spacing:3px;color:#8a8a8a;text-transform:uppercase;margin-bottom:34px;display:flex;align-items:center;gap:18px}
+.tp-k b{width:74px;height:74px;border-radius:20px;background:#1A1A1A;color:#E3BC52;font:800 44px Sora;display:grid;place-items:center;letter-spacing:0}
+.tp{background:#fff;border:2.5px solid #1A1A1A;border-radius:34px;box-shadow:12px 12px 0 #1A1A1A;padding:44px 46px 40px;flex:none}
+.tp-h{display:flex;align-items:center;gap:30px;padding-bottom:32px;border-bottom:2px dashed rgba(26,26,26,.18)}
+.tp-e{flex:none;width:150px;height:150px;border-radius:50%;background:#EBDDB5;display:grid;place-items:center;font-size:88px}
+.tp-h>div>span{display:block;font:700 24px Sora;letter-spacing:3px;color:#8a8a8a}
+.tp-h h2{font-family:'Instrument Serif';font-weight:400;font-size:84px;line-height:.98;letter-spacing:-2px;margin-top:6px}
+.tp-h h2 .gold{font-style:italic}
+.tp-r{display:flex;gap:22px;align-items:flex-start;margin-top:30px}
+.tp-r i{flex:none;font:800 20px Sora;letter-spacing:2px;font-style:normal;padding:10px 16px;border-radius:100px;background:#1A1A1A;color:#E3BC52;margin-top:4px;min-width:178px;text-align:center}
+.tp-r i.w{background:#C7443F;color:#fff}.tp-r i.g{background:#C9A84C;color:#1A1A1A}
+.tp-r p{font-size:35px;line-height:1.36;color:#2a2a2a}
+.s.tipo .in{justify-content:center}
+
 `;
 
   const list = (items, cls = '') => `<ol class="sp ${cls}">${items.map((it, k) => typeof it === 'string'
@@ -272,6 +288,11 @@ body.claro .code{font-size:40px}
       case 'nota':
         return { cls: 'nota nobot', body: `<div class="nt-k">${s.num ? `<b>${esc(s.num)}</b>` : ''}<span>${esc(s.kicker || '')}</span></div>
           <h2 class="nt-t"${s.size ? ` style="font-size:${s.size}px"` : ''}>${md(s.title)}</h2>${notepad(s.note || {})}${s.hint ? `<div class="nt-h">${md(s.hint)}</div>` : ''}` };
+      case 'tipo':
+        return { cls: 'tipo', body: `<div class="tp-k"><b>${esc(s.letter)}</b><span>${esc(s.kicker || 'Si te salió más ' + s.letter)}</span></div>
+          <div class="tp" style="transform:rotate(${s.r ?? -1}deg)"><div class="tp-h"><div class="tp-e">${s.emoji || '🏪'}</div><div><span>${esc(s.label || 'ERES…')}</span><h2>${md(s.title)}</h2></div></div>
+          ${(s.rows || []).map(r => `<div class="tp-r"><i class="${r.c || ''}">${esc(r.k)}</i><p>${md(r.t)}</p></div>`).join('')}</div>
+          ${s.hint ? `<div class="ts-h">${md(s.hint)}</div>` : ''}` };
       case 'guion':
         return { cls: 'guion', body: `<div class="gn-k"><b>${esc(s.scene)}</b>${s.place ? ' · ' + esc(s.place) : ''}</div><h2 class="gn-t">${md(s.title)}</h2>
           <div class="gn"><div class="no"><label>${esc(s.noLabel || 'Así…')}</label>${s.no.map(l => `<p>${md(l)}</p>`).join('')}</div>

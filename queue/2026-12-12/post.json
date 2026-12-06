@@ -1,0 +1,81 @@
+{
+  "fecha": "2026-12-12",
+  "hora": "20:30",
+  "tema": "Arreglemos un anuncio de Meta capa por capa: de «¡Visítanos! Somos los mejores» a uno que trae mensajes",
+  "pilar": "Publicidad en Meta sin quemar plata",
+  "formato": "capa por capa (transformación)",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "«¡Visítanos! Somos los mejores de la zona.» Si tu anuncio dice algo así, estás pagando para que la gente siga deslizando. 💸\n\nEl problema casi nunca es el presupuesto: es que el texto no le habla a nadie en particular, no dice qué ofreces, no da una razón para creerte y no dice qué hacer. «Somos los mejores» lo dice todo el mundo.\n\nArreglamos un anuncio de una barbería, capa por capa. Al final tienes la fórmula para escribir el tuyo antes de apretar «Publicar».\n\n¿Qué dice el texto de tu último anuncio? Pégalo en los comentarios y lo vemos 👇\n\n#negocioslocales #emprendedoreschile #maule #metaads #publicidaddigital",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Capa por capa",
+      "title": "Pagaste este anuncio. *Nadie escribió.*",
+      "size": 112,
+      "igpost": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "¡Visítanos! Somos los mejores de la zona. Calidad y buen servicio. 💈💈", "imgh": 260, "csize": 34, "x": 290, "y": 720, "w": 700, "r": -3},
+      "notes": [{"text": "¿y qué\nhago con\nesto?", "x": 70, "y": 830, "size": 64, "r": -6, "color": "#C7443F"}]
+    },
+    {
+      "type": "capa",
+      "num": "Antes",
+      "kicker": "El punto de partida",
+      "title": "Le habla a todos, *o sea, a nadie.*",
+      "post": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "¡Visítanos! Somos los mejores de la zona. Calidad y buen servicio. 💈💈", "imgh": 300},
+      "note": "«Somos los mejores» lo dice todo el mundo.",
+      "bad": true
+    },
+    {
+      "type": "capa",
+      "num": "Capa 1",
+      "kicker": "Para quién",
+      "title": "Habla con *una persona* con un problema.",
+      "post": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "[[¿Tienes matrimonio o fiesta este fin de semana?]]", "imgh": 300},
+      "note": "El que tiene ese problema, se detiene."
+    },
+    {
+      "type": "capa",
+      "num": "Capa 2",
+      "kicker": "Qué ofreces",
+      "title": "Di *exactamente* qué le vas a hacer.",
+      "post": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "¿Tienes matrimonio o fiesta este fin de semana? [[Corte y perfilado de barba en 40 minutos.]]", "imgh": 270},
+      "note": "Concreto le gana a «calidad y buen servicio»."
+    },
+    {
+      "type": "capa",
+      "num": "Capa 3",
+      "kicker": "Por qué creerte",
+      "title": "Muestra, *no prometas.*",
+      "post": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "¿Tienes matrimonio o fiesta este fin de semana? Corte y perfilado de barba en 40 minutos. [[En la foto, el antes y después de un cliente de esta semana.]]", "imgh": 230, "csize": 30},
+      "note": "Una foto real vale más que un «somos los mejores»."
+    },
+    {
+      "type": "capa",
+      "num": "Capa 4",
+      "kicker": "Qué hacer ahora",
+      "title": "Una acción *fácil* y dónde estás.",
+      "post": {"name": "barberia.centro", "place": "Publicidad", "avatar": "BC", "emoji": "💈", "caption": "¿Tienes matrimonio o fiesta este fin de semana? Corte y perfilado de barba en 40 minutos. En la foto, el antes y después de un cliente de esta semana. [[Escríbenos «HORA» y te damos el primer horario libre. 📍 Frente a la plaza.]]", "imgh": 190, "csize": 29},
+      "note": "Que el mensaje se escriba solo."
+    },
+    {
+      "type": "steps",
+      "tag": "La fórmula",
+      "title": "Tu próximo anuncio, *en 4 capas:*",
+      "items": [
+        {"t": "Para quién", "d": "Una persona con un problema o un momento: fiesta, regalo, almuerzo apurado."},
+        {"t": "Qué ofreces", "d": "Algo concreto, con tiempo, tamaño o precio."},
+        {"t": "Por qué creerte", "d": "Una foto real, un antes y después o un cliente contento."},
+        {"t": "Qué hacer ahora", "d": "Una palabra para escribirte y dónde estás."}
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y revisa tu anuncio *antes de pagar.*",
+      "body": "Si le falta una capa, el anuncio puede esperar cinco minutos más.",
+      "buttons": ["🔖 Guardar la fórmula"],
+      "sticker": {"e": "💸", "size": 240, "r": -8, "right": 120, "bottom": 460}
+    }
+  ]
+}

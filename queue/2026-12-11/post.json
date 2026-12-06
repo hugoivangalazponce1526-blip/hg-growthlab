@@ -1,0 +1,100 @@
+{
+  "fecha": "2026-12-11",
+  "hora": "13:00",
+  "tema": "En diciembre entra gente que nunca había venido: atender así… o así para que vuelva en enero (Navidad)",
+  "pilar": "Que el cliente vuelva",
+  "formato": "así… o así (comparación con guion)",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "La semana antes de Navidad te va a entrar gente que nunca había pisado tu local. La pregunta es si vuelven en enero. 🎁\n\nVienen apurados, buscando un regalo, y se quedan con la impresión de 5 minutos. Si los atiendes como a uno más, se van con la bolsa y no vuelven. Si les preguntas para quién es, les ofreces envolver y les das una razón para volver, quedaste en su cabeza.\n\nTres momentos, la misma escena atendida de dos formas. La diferencia está en un par de frases.\n\n¿Qué es lo que más te piden para regalar en tu local? Te leo 👇\n\n#negocioslocales #emprendedoreschile #molina #navidad2026 #atencionalcliente",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Así… o así · Navidad",
+      "title": "En diciembre te entra gente *que nunca había venido.*",
+      "size": 96,
+      "img": "img_portada.jpg",
+      "imgTop": 70
+    },
+    {
+      "type": "point",
+      "title": "Vienen por un regalo.\n==¿Y en enero?==",
+      "body": "Depende de **cómo los atiendas** en 5 minutos de apuro."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 1",
+      "place": "No sabe qué regalar",
+      "title": "La duda",
+      "no": [
+        "—Todo lo que hay está ahí."
+      ],
+      "si": [
+        "—¿Para quién es? ¿Qué le gusta? Le muestro dos opciones."
+      ],
+      "note": "Pregunta antes de mostrar."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 2",
+      "place": "Cuando paga",
+      "title": "La caja",
+      "no": [
+        "—Son 12 mil. ¿Bolsa?"
+      ],
+      "si": [
+        "—¿Se lo envuelvo? Y le dejo la boleta aparte por si lo quieren cambiar."
+      ],
+      "note": "Ofrece antes de que te lo pidan."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 3",
+      "place": "Cuando se va",
+      "title": "La despedida",
+      "no": [
+        "—Felices fiestas."
+      ],
+      "si": [
+        "—Felices fiestas. En enero llega [algo nuevo], ¿le aviso por WhatsApp?"
+      ],
+      "note": "Pide el contacto con una razón concreta."
+    },
+    {
+      "type": "steps",
+      "tag": "Para que vuelva",
+      "title": "Lo que haces *después de Navidad:*",
+      "items": [
+        {
+          "t": "Anota quién vino por primera vez",
+          "d": "Nombre y WhatsApp, solo si te dio permiso."
+        },
+        {
+          "t": "Dale una razón con fecha",
+          "d": "Algo nuevo en enero o un vale que vence a fin de mes."
+        },
+        {
+          "t": "Escríbele una vez en enero",
+          "d": "Un mensaje corto y personal. No una cadena de ofertas."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces a alguien que va a atender *la semana más loca del año*?",
+      "body": "Mándaselo antes del 24. Cinco minutos de apuro pueden ser un cliente para todo el año.",
+      "buttons": [
+        "📩 Mándaselo a quien atiende un local"
+      ],
+      "labi": {
+        "pose": "saludo",
+        "expresion": "guino",
+        "w": 270,
+        "right": 80,
+        "y": 720
+      }
+    }
+  ]
+}

@@ -35,3 +35,10 @@
 - 2026-12-04 · Carrusel (notas del celular) · Horario de fiestas (8, 24, 25, 31 dic y 1 ene): dónde avisarlo, con textos para copiar
 - 2026-12-05 · Carrusel (sigue la línea) · Ya te pagó, ¿y ahora qué?: 5 paradas para que el cliente vuelva
 - 2026-12-06 · Carrusel (elige tu plan) · Te da vergüenza grabarte: tu primer Reel con plan A, B o C
+- 2026-12-07 · Carrusel (historia de marca) · El teléfono rojo de las paletas del Magic Castle Hotel: un detalle barato que la gente cuenta
+- 2026-12-08 · Carrusel (test sí/no) · ¿Publicas para tu cliente o para ti? 5 preguntas antes de publicar
+- 2026-12-09 · Carrusel (clásico con metáfora) · Nadie quiere ser el primero en entrar: 4 formas de que tu local se vea con vida
+- 2026-12-10 · Carrusel (laboratorio de prompts con Labi) · Sácale una foto a tu local y muéstrasela a la IA: 3 prompts (fachada, producto, caja)
+- 2026-12-11 · Carrusel (así… o así, Navidad) · En diciembre entra gente nueva: 3 momentos para que vuelva en enero
+- 2026-12-12 · Carrusel (capa por capa) · Arreglemos un anuncio de Meta: de «¡Visítanos! Somos los mejores» a uno que trae mensajes
+- 2026-12-13 · Carrusel (quiz ¿qué tipo de local eres?) · El secreto mejor guardado, el que grita ofertas o el que desapareció

@@ -1,0 +1,49 @@
+{
+  "fecha": "2026-12-08",
+  "hora": "20:30",
+  "tema": "Test: ¿publicas para tu cliente o para ti? 5 preguntas antes de subir tu próxima publicación",
+  "pilar": "Instagram que vende",
+  "formato": "test sí/no",
+  "estilo": "claro",
+  "fondo": "puntos",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "Hay locales que publican todos los días y no les escribe nadie. Casi siempre es por lo mismo: publican para ellos, no para el cliente. 📱\n\nUna publicación que vende responde algo que el cliente quiere saber: qué es, cuánto cuesta, quién está detrás y qué tiene que hacer para comprarlo. Una que no vende es linda… y nada más.\n\nHaz el test con tu última publicación. Cinco preguntas, sí o no, sin hacer trampa.\n\n¿Cuántos «sí» sacaste? Cuéntame en los comentarios 👇\n\n#negocioslocales #emprendedoreschile #maule #instagramparanegocios #contenidoquevende",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Test de 5 preguntas",
+      "title": "¿Publicas para tu cliente… *o para ti?*",
+      "size": 128,
+      "sub": "Hazlo con tu última publicación.",
+      "stickers": [
+        {"e": "📱", "x": 600, "y": 900, "size": 230, "r": 10},
+        {"e": "🤔", "x": 830, "y": 1110, "size": 130, "r": -10}
+      ],
+      "notes": [
+        {"text": "sé honesto 😅\nnadie te ve", "x": 110, "y": 1000, "size": 66, "r": -5, "color": "#8F6F22"}
+      ]
+    },
+    {"type": "test", "n": 1, "q": "¿Tu última publicación responde algo que te preguntan *en el mesón?*", "hint": "«¿Tienen sin azúcar?» «¿Hasta qué hora?»\nEso ya es contenido."},
+    {"type": "test", "n": 2, "q": "¿Se entiende qué vendes *sin leer el texto?*", "hint": "La gente desliza rápido.\nLa foto tiene que hablar sola."},
+    {"type": "test", "n": 3, "q": "¿Aparece *una persona* en tus últimas 9 publicaciones?", "hint": "Tú, tu equipo o un cliente contento.\nLa gente le compra a gente."},
+    {"type": "test", "n": 4, "q": "¿Dice *cuánto cuesta* o cómo saberlo al tiro?", "hint": "Si el precio es un misterio,\nmuchos ni preguntan."},
+    {"type": "test", "n": 5, "q": "¿Dice *qué hacer* después: escribir, reservar o ir?", "hint": "Si no lo dices,\nel cliente no lo adivina."},
+    {
+      "type": "score",
+      "title": "¿Cuántos *«sí»* sacaste?",
+      "rows": [
+        {"k": "5", "t": "Publicas para tu cliente.", "d": "Sigue así y repite lo que más mensajes te trae."},
+        {"k": "3-4", "t": "Vas bien. Ajusta lo que falta.", "d": "Cada «no» es una duda que el cliente se queda sin resolver."},
+        {"k": "0-2", "t": "Estás publicando para ti.", "d": "Pasa este test antes de cada publicación por un mes."}
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y hazlo *antes de publicar.*",
+      "body": "Treinta segundos antes de subir algo te pueden ahorrar una publicación que nadie mira.",
+      "buttons": ["🔖 Guardar el test"],
+      "sticker": {"e": "✅", "size": 210, "r": 10, "right": 120, "bottom": 430}
+    }
+  ]
+}

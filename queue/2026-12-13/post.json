@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-12-13",
+  "hora": "13:00",
+  "tema": "Quiz: ¿qué tipo de local eres? El secreto mejor guardado, el de las ofertas o el que desapareció (y qué hacer en cada caso)",
+  "pilar": "Atraer clientes al local",
+  "formato": "quiz ¿qué tipo de local eres? (A/B/C con tarjetas de resultado)",
+  "estilo": "claro",
+  "fondo": "puntos",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "Hay locales buenísimos que nadie conoce, otros que solo se llenan con descuento y otros que un día dejaron de aparecer. ¿Cuál eres tú? 🤔\n\nResponde 3 preguntas y anota tus letras. Al final te digo qué tipo de local eres, cuál es tu superpoder, tu punto ciego y una sola cosa para hacer esta semana.\n\nSin trampa: nadie está mirando. Y si reconoces a un local amigo en alguna tarjeta, ya sabes a quién mandárselo.\n\n¿Te salió A, B o C? Cuéntame en los comentarios 👇\n\n#negocioslocales #emprendedoreschile #molina #comerciolocal #atraerclientes",
+  "slides": [
+    {
+      "type": "cover",
+      "dark": true,
+      "tag": "Quiz de 3 preguntas",
+      "title": "¿Qué tipo de local eres? *A, B o C.*",
+      "size": 126,
+      "sub": "Anota tus letras.",
+      "stickers": [
+        {"e": "🤫", "x": 120, "y": 960, "size": 170, "r": -10},
+        {"e": "📢", "x": 440, "y": 1010, "size": 170, "r": 6},
+        {"e": "👻", "x": 760, "y": 950, "size": 170, "r": 12}
+      ]
+    },
+    {
+      "type": "choose",
+      "tag": "Pregunta 1 de 3",
+      "title": "Tu última publicación fue…",
+      "options": [
+        {"k": "A", "t": "¿Publicación?", "d": "Mi local se conoce de boca en boca."},
+        {"k": "B", "t": "Ayer: «2x1 solo hoy»", "d": "Y antes de ayer, otra oferta."},
+        {"k": "C", "t": "Hace meses", "d": "Partí con todo y se me fue pasando."}
+      ]
+    },
+    {
+      "type": "choose",
+      "tag": "Pregunta 2 de 3",
+      "title": "Un cliente nuevo llega porque…",
+      "options": [
+        {"k": "A", "t": "Un amigo le contó", "d": "Casi siempre es así."},
+        {"k": "B", "t": "Vio una promoción", "d": "Y pregunta si sigue vigente."},
+        {"k": "C", "t": "Pasaba por fuera", "d": "Fue pura casualidad."}
+      ]
+    },
+    {
+      "type": "choose",
+      "tag": "Pregunta 3 de 3",
+      "title": "La frase que más escuchas:",
+      "options": [
+        {"k": "A", "t": "«¡No sabía que existía!»", "d": "Y vive a dos cuadras."},
+        {"k": "B", "t": "«¿Hoy no hay descuento?»", "d": "Y si no hay, no compra."},
+        {"k": "C", "t": "«¿Siguen abiertos?»", "d": "Porque tu Instagram dice otra cosa."}
+      ]
+    },
+    {
+      "type": "tipo",
+      "letter": "A",
+      "emoji": "🤫",
+      "title": "El secreto *mejor guardado*",
+      "rows": [
+        {"k": "SUPERPODER", "c": "g", "t": "Lo que vendes es bueno y quien prueba, vuelve."},
+        {"k": "PUNTO CIEGO", "c": "w", "t": "El boca a boca llega hasta donde llegan tus clientes."},
+        {"k": "ESTA SEMANA", "t": "Pídele a 3 clientes felices una reseña en Google."}
+      ]
+    },
+    {
+      "type": "tipo",
+      "letter": "B",
+      "emoji": "📢",
+      "r": 1,
+      "title": "El que *grita ofertas*",
+      "rows": [
+        {"k": "SUPERPODER", "c": "g", "t": "Sabes moverte y tu gente te ve seguido."},
+        {"k": "PUNTO CIEGO", "c": "w", "t": "Atraes al que busca precio, y ese se va con el próximo descuento."},
+        {"k": "ESTA SEMANA", "t": "Una publicación sin descuento: cómo lo haces o quién está detrás."}
+      ]
+    },
+    {
+      "type": "tipo",
+      "letter": "C",
+      "emoji": "👻",
+      "title": "El que *desapareció*",
+      "rows": [
+        {"k": "SUPERPODER", "c": "g", "t": "Ya hiciste lo difícil: abrir y partir."},
+        {"k": "PUNTO CIEGO", "c": "w", "t": "Un perfil abandonado parece un local cerrado."},
+        {"k": "ESTA SEMANA", "t": "Sube una foto de hoy con tu horario. Solo eso, para volver."}
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces un local que es *tipo A, B o C*?",
+      "body": "Mándaselo. Capaz que se reconoce y esta semana hace el cambio.",
+      "buttons": ["📩 Mándaselo a ese local"],
+      "sticker": {"e": "📩", "size": 220, "r": -8, "right": 120, "bottom": 450}
+    }
+  ]
+}

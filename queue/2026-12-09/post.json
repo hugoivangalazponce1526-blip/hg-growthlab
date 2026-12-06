@@ -1,0 +1,70 @@
+{
+  "fecha": "2026-12-09",
+  "hora": "13:00",
+  "tema": "Nadie quiere ser el primero en entrar: 4 formas de que tu local se vea con vida desde la vereda",
+  "pilar": "Atraer clientes al local",
+  "formato": "clásico (metáfora + resaltado)",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "¿Alguna vez pasaste por fuera de un local vacío y seguiste de largo, aunque tenías hambre? Tus clientes hacen lo mismo. 🚶\n\nCuando un local se ve vacío desde la calle, el que pasa piensa «por algo será», aunque lo que vendes sea muy bueno. Y al revés: un local con movimiento atrae más movimiento.\n\nNo necesitas remodelar. Con dónde sientas a la gente, la puerta, lo que se ve trabajando y lo que muestras en Instagram, tu local se ve vivo desde afuera.\n\n¿Qué ve hoy alguien que pasa por fuera de tu local? Cuéntame 👇\n\n#negocioslocales #emprendedoreschile #molina #comerciolocal #atraerclientes",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Para que entren",
+      "title": "Nadie quiere ser *el primero en entrar.*",
+      "size": 122,
+      "img": "img_portada.jpg",
+      "imgTop": 150
+    },
+    {
+      "type": "point",
+      "title": "Un local que se ve vacío ==da desconfianza.==",
+      "body": "El que pasa piensa **«por algo será»**,\naunque tu producto sea muy bueno."
+    },
+    {
+      "type": "vs",
+      "title": "La misma vereda, *dos locales*",
+      "noLabel": "SE VE CERRADO",
+      "no": "Puerta cerrada, luces a medias y nadie a la vista desde la calle.",
+      "siLabel": "SE VE VIVO",
+      "si": "Puerta abierta, luz encendida y alguien atendiendo **donde se ve desde afuera.**"
+    },
+    {
+      "type": "point",
+      "num": "01",
+      "title": "Sienta a la gente *cerca de la ventana*",
+      "body": "Los primeros clientes del día, en la mesa que se ve desde la calle.\n**Gente atrae gente.**"
+    },
+    {
+      "type": "point",
+      "num": "02",
+      "title": "Deja la puerta *abierta*",
+      "body": "Si el clima y el local lo permiten.\nUna puerta cerrada es **un paso más** para entrar."
+    },
+    {
+      "type": "point",
+      "num": "03",
+      "title": "Que se vea *trabajar*",
+      "body": "El pan saliendo, la tijera en acción, la plancha encendida.\n**Que se note que pasan cosas.**"
+    },
+    {
+      "type": "point",
+      "num": "04",
+      "title": "Haz lo mismo *en Instagram*",
+      "body": "Muestra gente, no solo productos.\nUn perfil sin personas **se ve como un local vacío.**"
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "Nunca fue el local.\nFue ==que se viera vivo.=="
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y mira tu vereda *mañana temprano.*",
+      "body": "Párate un minuto al frente de tu local. ¿Tú entrarías?",
+      "buttons": ["🔖 Guardar los 4 trucos"],
+      "sticker": {"e": "🚪", "size": 240, "r": -8, "right": 120, "bottom": 460}
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-10",
+  "hora": "20:30",
+  "tema": "Sácale una foto a tu local y muéstrasela a la IA: 3 prompts con foto (fachada, producto y caja)",
+  "pilar": "IA para tu negocio",
+  "formato": "laboratorio de prompts con Labi (copiar y pegar)",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "Tú ves tu local todos los días. Por eso ya no lo ves. 👀\n\nChatGPT y otras IA pueden mirar una foto y decirte qué ve alguien que llega por primera vez. Le sacas una foto a tu fachada, a tu producto o a lo que ve el cliente cuando paga, la subes con el botón + o el clip, y pegas el prompt.\n\nAquí van 3 para copiar. Cambia lo que va entre [corchetes]. Tómalo como una segunda opinión: tú conoces a tus clientes mejor que nadie.\n\n¿Cuál foto vas a probar primero? Cuéntame qué te dijo 👇\n\n#negocioslocales #emprendedoreschile #maule #inteligenciaartificial #chatgpt",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Laboratorio de Labi 🧪",
+      "title": "Sácale una foto a tu local y *muéstrasela a la IA.*",
+      "size": 98,
+      "labi": {
+        "pose": "apuntar",
+        "expresion": "feliz",
+        "w": 430,
+        "right": 60,
+        "bottom": 30
+      },
+      "stickers": [
+        {
+          "e": "📸",
+          "x": 150,
+          "y": 820,
+          "size": 200,
+          "r": -10
+        }
+      ],
+      "notes": [
+        {
+          "text": "3 prompts\npara copiar 👇",
+          "x": 110,
+          "y": 1090,
+          "size": 66,
+          "r": -4,
+          "color": "#8F6F22"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Lo ves todos los días.\n==Por eso no lo ves.==",
+      "body": "La IA puede mirar una foto y decirte **qué ve alguien que llega por primera vez.**\nSúbela con el botón + o el clip y pega el prompt."
+    },
+    {
+      "type": "prompt",
+      "icon": "🏪",
+      "title": "1 · Tu fachada, vista desde la vereda",
+      "body": "Saca la foto desde la vereda de enfrente:",
+      "prompt": "Esta es la fachada de mi [tipo de local] en [comuna]. Imagina que pasas caminando: ¿entiendes qué vendo en 3 segundos? ¿Qué te haría entrar y qué te haría seguir de largo? Dame 3 cambios baratos.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "🥐",
+      "title": "2 · La foto que vas a publicar",
+      "body": "Antes de subirla a Instagram:",
+      "prompt": "Quiero publicar esta foto de [producto]. ¿Dan ganas de comprarlo? ¿Qué cambiarías de luz, fondo y ángulo? Después escríbeme 3 textos cortos para publicarla.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "💳",
+      "title": "3 · Lo que ve el cliente cuando paga",
+      "body": "Saca la foto desde donde se para el cliente:",
+      "prompt": "Esto es lo que ve un cliente mientras paga en mi local. ¿Qué podría ofrecerle aquí que hoy no muestro? ¿Qué se ve desordenado o confuso? Dame 3 ideas concretas.",
+      "center": true
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "La IA ve la foto. *Tú conoces a tus clientes.*",
+      "body": "Quédate con lo que te haga sentido y **pruébalo una semana.**\nLo demás, a la basura sin culpa."
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y saca *la primera foto mañana.*",
+      "body": "Una foto, un prompt y 5 minutos. Vas a ver tu local con otros ojos.",
+      "buttons": [
+        "🔖 Guardar los 3 prompts"
+      ],
+      "sticker": {
+        "e": "🧪",
+        "size": 240,
+        "r": -8,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

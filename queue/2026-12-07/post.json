@@ -1,0 +1,82 @@
+{
+  "fecha": "2026-12-07",
+  "hora": "13:00",
+  "tema": "Historia de marca: el teléfono rojo de las paletas del Magic Castle Hotel (un detalle barato que la gente cuenta)",
+  "pilar": "Que el cliente vuelva",
+  "formato": "historia de marca",
+  "estilo": "claro",
+  "fondo": "liso",
+  "estado": "pendiente",
+  "generado": "2026-12-06T18:55:00-03:00",
+  "caption": "Un hotel sin lujos en Los Ángeles se hizo famoso por un teléfono rojo al lado de la piscina. ☎️\n\nEl Magic Castle Hotel es un edificio de departamentos de los años 50 convertido en hotel. No puede competir con los hoteles cinco estrellas en instalaciones. Pero levantas ese teléfono, pides paletas heladas y al rato llega alguien con guantes blancos y una bandeja plateada. Gratis. Hasta escritores de libros de negocios lo usan como ejemplo.\n\nTu local no necesita una piscina. Necesita un detalle chico, barato y fácil de contar.\n\n¿Cuál sería el «teléfono rojo» de tu local? Te leo 👇\n\n#negocioslocales #emprendedoreschile #molina #historiasdemarca #experienciadelcliente",
+  "slides": [
+    {
+      "type": "cover",
+      "serif": true,
+      "tag": "Historia de marca",
+      "title": "El hotel que se hizo famoso por *un teléfono rojo.*",
+      "size": 116,
+      "img": "img_portada.jpg",
+      "imgTop": 60
+    },
+    {
+      "type": "story",
+      "num": "01",
+      "kicker": "El hotel",
+      "title": "No tiene *nada de lujo.*",
+      "body": "El Magic Castle Hotel, en Los Ángeles, es un **edificio de departamentos de los años 50** convertido en hotel.\nPiezas sencillas. Una piscina chica. Nada para sacar fotos.",
+      "sticker": {"e": "🏨", "size": 220, "r": 8, "bottom": 120}
+    },
+    {
+      "type": "story",
+      "num": "02",
+      "kicker": "El detalle",
+      "title": "Junto a la piscina hay *un teléfono rojo.*",
+      "size": 112,
+      "body": "Lo levantas y te contestan:\n**«Popsicle Hotline»**, algo así como *la línea de las paletas heladas.*",
+      "sticker": {"e": "☎️", "size": 220, "r": -8, "bottom": 120}
+    },
+    {
+      "type": "story",
+      "num": "03",
+      "kicker": "La entrega",
+      "title": "Llegan con *guantes blancos.*",
+      "body": "Al rato aparece alguien del hotel con una **bandeja plateada** llena de paletas.\nLas entrega en la piscina. **Gratis.**",
+      "sticker": {"e": "🍭", "size": 220, "r": 10, "bottom": 120}
+    },
+    {
+      "type": "story",
+      "num": "04",
+      "kicker": "No es lo único",
+      "title": "La ropa vuelve *envuelta en papel.*",
+      "body": "El lavado es gratis y te la devuelven doblada, **envuelta en papel café y amarrada con pita.**\nTambién hay un menú de snacks sin costo.",
+      "sticker": {"e": "🧺", "size": 220, "r": -6, "bottom": 120}
+    },
+    {
+      "type": "story",
+      "num": "05",
+      "kicker": "El resultado",
+      "title": "La gente *lo cuenta.*",
+      "body": "Sin cinco estrellas, está entre los **hoteles mejor evaluados de Los Ángeles**, y hasta libros de negocios lo usan de ejemplo.\nNo compiten en instalaciones: compiten en **cómo te sientes al irte.**",
+      "sticker": {"e": "⭐", "size": 210, "r": 8, "bottom": 110}
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Lo que puedes copiar",
+      "title": "Tu local no necesita piscina. *Necesita esto:*",
+      "items": [
+        {"t": "Un detalle que nadie espera", "d": "Barato y fácil de repetir: un dulce envuelto a mano, un café de cortesía."},
+        {"t": "Hazlo con ceremonia", "d": "La bandeja y los guantes valen más que la paleta. Cómo lo entregas es el detalle."},
+        {"t": "Que sea fácil de contar", "d": "Si se puede contar en una frase o sacarle una foto, el cliente lo cuenta por ti."}
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces un local que podría tener *su teléfono rojo*?",
+      "body": "Mándale esta historia. A veces lo que hace volver a un cliente cuesta menos que un anuncio.",
+      "buttons": ["📩 Enviársela a alguien con local"],
+      "sticker": {"e": "☎️", "size": 210, "r": -10, "right": 110, "bottom": 420}
+    }
+  ]
+}

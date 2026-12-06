@@ -142,6 +142,7 @@ Para escenas con personas: "foto estilo documental, luz natural de día, persona
 | Así… o así (guion) | Envíos ("mándaselo a…"). La misma situación atendida fría y cálida | cover foto + `point` + `guion` ×3 + `steps` + `cta` con `labi` | queue/2026-11-28 |
 | Laboratorio de prompts | Guardados. Prompts para copiar con Labi en la portada | cover con `labi` + `point` + `prompt` ×3 (con `"center": true`) + `point` dark + `cta` | queue/2026-11-25 |
 | Notas del celular | Guardados. Plantillas para copiar dentro de una hoja de la app de Notas | cover con `notepad` + `point` + `nota` ×5 + `point` dark + `cta` | queue/2026-12-04 (horario de fiestas) |
+| Quiz «¿qué tipo de local eres?» | Envíos y comentarios («¿te salió A, B o C?»). Cierre: «mándaselo a ese local» | cover dark con `stickers` + `choose` ×3 (con `tag` «Pregunta N de 3») + `tipo` ×3 + `cta` | queue/2026-12-13 |
 | Clásico HG (metáfora + ==resaltado==) | Sigue siendo válido, máximo 1 vez por semana | cover + point + vs + checklist + cta | queue/2026-11-06 |
 
 Otros formatos virales para ir probando (crear el tipo de slide si hace falta): "Cosas que me hubiera gustado saber antes de abrir mi local" (solo con experiencias reales que cuente Hugo), "Lo que no funcionó" (anti vitrina), transformación capa por capa de una bio o una publicación, test "¿qué tipo de local eres?", "Dato de laboratorio" de Labi.
@@ -186,3 +187,7 @@ Otros formatos virales para ir probando (crear el tipo de slide si hace falta): 
 - `nota {num, kicker, title, note, hint, size}`: hoja de la app de Notas del celular con texto para copiar. `note: {head, date, lines:[...], check, copy, size}`; `check: true` pone círculos de checklist; `copy: false` quita la etiqueta «COPIA Y PEGA»; `size` achica la letra si son muchas líneas (máx. ~7 líneas a 34 px). `hint` = nota manuscrita de abajo.
 - `notepad` (capa decorativa, sirve en la cover): la misma hoja posicionada con `x, y, w, r`. Déjala bajo el titular (y ≥ 800 si el titular ocupa 3 líneas).
 - Captura de fotos de ChatGPT cuando la carpeta Descargas no está conectada en la sesión: overlay con JS (`position:fixed`, alto = `innerHeight`, imagen arriba a la izquierda) y `zoom` con `save_to_disk` sobre la región de la imagen SIN `scale` (sale 980×1225); luego se escala a 1080×1350.
+
+### Formatos nuevos del motor (semana del 7-dic-2026)
+- `tipo {letter, emoji, title, rows:[{k, t, c}], kicker, label, r, hint}`: tarjeta de resultado de un quiz «¿qué tipo de local eres?». `title` admite `*…*` (va en serif cursiva dorada). En `rows`, `c: "g"` = pastilla dorada (superpoder), `c: "w"` = roja (punto ciego), sin `c` = negra (acción de la semana). `r` = rotación de la tarjeta (por defecto -1).
+- Las preguntas del quiz se arman con `choose` (con `tag` «Pregunta N de 3» y opciones A/B/C).
