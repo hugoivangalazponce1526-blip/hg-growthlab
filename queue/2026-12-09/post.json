@@ -5,7 +5,7 @@
   "pilar": "Atraer clientes al local",
   "formato": "clásico (metáfora + resaltado)",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-06T18:55:00-03:00",
   "caption": "¿Alguna vez pasaste por fuera de un local vacío y seguiste de largo, aunque tenías hambre? Tus clientes hacen lo mismo. 🚶\n\nCuando un local se ve vacío desde la calle, el que pasa piensa «por algo será», aunque lo que vendes sea muy bueno. Y al revés: un local con movimiento atrae más movimiento.\n\nNo necesitas remodelar. Con dónde sientas a la gente, la puerta, lo que se ve trabajando y lo que muestras en Instagram, tu local se ve vivo desde afuera.\n\n¿Qué ve hoy alguien que pasa por fuera de tu local? Cuéntame 👇\n\n#negocioslocales #emprendedoreschile #molina #comerciolocal #atraerclientes",
   "slides": [
@@ -63,8 +63,19 @@
       "type": "cta",
       "title": "Guárdalo y mira tu vereda *mañana temprano.*",
       "body": "Párate un minuto al frente de tu local. ¿Tú entrarías?",
-      "buttons": ["🔖 Guardar los 4 trucos"],
-      "sticker": {"e": "🚪", "size": 240, "r": -8, "right": 120, "bottom": 460}
+      "buttons": [
+        "🔖 Guardar los 4 trucos"
+      ],
+      "sticker": {
+        "e": "🚪",
+        "size": 240,
+        "r": -8,
+        "right": 120,
+        "bottom": 460
+      }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-09T12:53:26-03:00",
+  "permalink": "https://www.instagram.com/p/Dgu8iDLoY-k/",
+  "musica_sugerida": "Good Life – OneRepublic"
 }
