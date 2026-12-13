@@ -1,0 +1,124 @@
+{
+  "fecha": "2026-12-15",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "20:30",
+  "tema": "Historia de marca: Pret A Manger no quiso tarjeta de puntos y dejó que su equipo regalara cafés",
+  "pilar": "Que el cliente vuelva",
+  "formato": "historia de marca",
+  "fondo": "liso",
+  "caption": "Una cadena de cafés evaluó hacer tarjeta de puntos… y prefirió que su equipo regalara cafés. ☕\n\nEn 2015, el gerente general de Pret A Manger contó que no querían gastar en un sistema complicado de puntos. En vez de eso, cada trabajador puede regalar un café (y a veces algo de comer) al cliente que elija, con un límite por semana. Tuvo críticas, y en el carrusel también te cuento por qué.\n\nLo que sí puedes copiar en tu local: un regalo chico, por sorpresa y con un criterio justo.\n\n¿Tú prefieres juntar timbres o que te sorprendan? 👇\n\n#negocioslocales #emprendedoreschile #molina #fidelizacion #historiasdemarca",
+  "slides": [
+    {
+      "type": "cover",
+      "serif": true,
+      "tag": "Historia de marca",
+      "title": "La cadena que *no quiso* tarjeta de puntos.",
+      "size": 116,
+      "img": "img_portada.jpg",
+      "imgTop": 60
+    },
+    {
+      "type": "story",
+      "num": "01",
+      "kicker": "La cadena",
+      "title": "Café y sándwiches *para llevar.*",
+      "body": "Pret A Manger es una cadena inglesa de **comida para llevar**: café, sándwiches y ensaladas.\nMucha gente pasa todos los días camino al trabajo.",
+      "sticker": {
+        "e": "🥪",
+        "size": 220,
+        "r": 8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "02",
+      "kicker": "La pregunta",
+      "title": "¿Y si hacemos *tarjeta de puntos?*",
+      "body": "Lo evaluaron. En 2015, su gerente general, **Clive Schlee**, contó que no querían gastar en **un sistema complicado de puntos y análisis.**",
+      "sticker": {
+        "e": "💳",
+        "size": 220,
+        "r": -8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "03",
+      "kicker": "Lo que hicieron",
+      "title": "Le dieron el poder *al que atiende.*",
+      "body": "Cada trabajador puede **regalar un café**, y a veces algo de comer, al cliente que él elija.\nCon un **límite por semana.**",
+      "sticker": {
+        "e": "☕",
+        "size": 220,
+        "r": 10,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "04",
+      "kicker": "El resultado",
+      "title": "Más de *1 de cada 4.*",
+      "body": "Según la revista **TIME**, así un **28 % de los clientes** recibía algo gratis.\nNo por juntar timbres: **por sorpresa.**",
+      "sticker": {
+        "e": "🎁",
+        "size": 210,
+        "r": -6,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "05",
+      "kicker": "La parte polémica",
+      "title": "«Al que me cae bien» *tiene su riesgo.*",
+      "size": 104,
+      "body": "Schlee dijo que el equipo elige según quién le cae bien, y no faltaron las críticas: **¿y el resto de los clientes?**\nEn tu local, mejor con un criterio claro.",
+      "sticker": {
+        "e": "🤔",
+        "size": 200,
+        "r": 8,
+        "bottom": 110
+      }
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Lo que puedes copiar",
+      "title": "Tu local no necesita un sistema. *Necesita esto:*",
+      "items": [
+        {
+          "t": "Dale permiso a tu equipo",
+          "d": "Un café, un queque o un extra a la semana, para regalar sin preguntarte."
+        },
+        {
+          "t": "Que sea sorpresa",
+          "d": "Lo que el cliente espera, lo agradece. Lo que no espera, lo cuenta."
+        },
+        {
+          "t": "Con un criterio justo",
+          "d": "El de todos los días, el que esperó de más o el que viene por primera vez."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces a alguien que va a *imprimir tarjetas de puntos?*",
+      "body": "Mándale esta historia antes. A lo mejor un café sorpresa le sirve más que diez timbres.",
+      "buttons": [
+        "📩 Enviársela a alguien con local"
+      ],
+      "sticker": {
+        "e": "☕",
+        "size": 210,
+        "r": -10,
+        "right": 110,
+        "bottom": 420
+      }
+    }
+  ]
+}

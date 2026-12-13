@@ -1,0 +1,95 @@
+{
+  "fecha": "2026-12-17",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "20:30",
+  "tema": "Tu saludo de fin de año sin sonar a tarjeta genérica: 3 prompts (post, carrusel del año y mensaje a clientes fieles)",
+  "pilar": "IA para tu negocio",
+  "formato": "laboratorio de prompts con Labi (copiar y pegar)",
+  "caption": "«Felices fiestas les desea la familia de…» y siguen deslizando. 🎄\n\nEl saludo de fin de año puede ser la publicación más cercana de tu local, o la más olvidable. La diferencia está en los detalles reales: lo que pasó este año, tus clientes de siempre, lo que te piden siempre.\n\nLabi armó 3 prompts para que la IA te ayude a escribirlo sin que suene a tarjeta de supermercado: un post de agradecimiento, tu año en 5 fotos y un mensaje para tus clientes fieles. Tú pones los detalles.\n\n¿Cuál fue el mejor momento de tu local este año? 👇\n\n#negocioslocales #emprendedoreschile #molina #inteligenciaartificial #chatgpt",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Laboratorio de Labi 🧪",
+      "title": "Tu saludo de fin de año, *sin sonar a tarjeta.*",
+      "size": 104,
+      "labi": {
+        "pose": "apuntar",
+        "expresion": "feliz",
+        "w": 430,
+        "right": 60,
+        "bottom": 30
+      },
+      "stickers": [
+        {
+          "e": "🎄",
+          "x": 150,
+          "y": 820,
+          "size": 200,
+          "r": -10
+        }
+      ],
+      "notes": [
+        {
+          "text": "3 prompts\npara copiar 👇",
+          "x": 110,
+          "y": 1090,
+          "size": 66,
+          "r": -4,
+          "color": "#8F6F22"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "title": "«Felices fiestas les desea…»\n==Y nadie lo lee.==",
+      "body": "La IA te ayuda a escribir algo **que suene a tu local**, si le das detalles reales.\nCopia, rellena los [corchetes] y pega."
+    },
+    {
+      "type": "prompt",
+      "icon": "🙌",
+      "title": "1 · El post de agradecimiento",
+      "body": "Para publicar la última semana de diciembre:",
+      "prompt": "Tengo un [tipo de local] en [comuna]. Escribe un texto corto de fin de año para Instagram que agradezca a mis clientes. Usa estos momentos reales del año: [momento 1], [momento 2], [momento 3]. Tono cercano, sin frases de tarjeta.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "📸",
+      "title": "2 · Tu año en 5 fotos",
+      "body": "Para un carrusel con fotos que ya tienes:",
+      "prompt": "Voy a publicar un carrusel con 5 fotos de mi local de este año: [describe cada foto]. Escríbeme una frase corta para cada foto y un texto final que invite a volver en enero.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "💬",
+      "title": "3 · El mensaje a tus clientes fieles",
+      "body": "Para mandar por WhatsApp, uno por uno:",
+      "prompt": "Escribe un mensaje de WhatsApp de máximo 3 líneas para un cliente que viene seguido a mi [tipo de local]. Se llama [nombre] y siempre pide [producto]. Que suene escrito por mí, no por una empresa.",
+      "center": true
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "La IA escribe. *Los detalles los pones tú.*",
+      "body": "Sin momentos reales, te va a salir otra tarjeta genérica.\n**Lee, cambia lo que no suene a ti y publica.**"
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y úsalo *antes del 31.*",
+      "body": "Tres prompts, tres textos listos para cerrar el año con tus clientes.",
+      "buttons": [
+        "🔖 Guardar los 3 prompts"
+      ],
+      "sticker": {
+        "e": "🧪",
+        "size": 240,
+        "r": -8,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

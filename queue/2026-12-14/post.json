@@ -1,0 +1,141 @@
+{
+  "fecha": "2026-12-14",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "13:00",
+  "tema": "Te dejaron 1 estrella en Google: 3 respuestas para copiar (y la que no debes mandar)",
+  "pilar": "Atraer clientes al local",
+  "formato": "capturas de chat",
+  "fondo": "liso",
+  "caption": "Esa reseña de 1 estrella no la lee solo quien la escribió. La leen todos los que te buscan después. 👀\n\nPor eso la respuesta no es para ganarle la discusión al cliente: es para el próximo que está decidiendo si ir o no a tu local. Defenderte en público espanta más que la reseña misma.\n\nEn el carrusel van 3 respuestas para copiar: cuando el cliente tiene razón, cuando no fue así y cuando te dejan una estrella sin decir nada.\n\n¿Cuál es la reseña más injusta que te han dejado? Cuéntala abajo, sin nombres. 💬\n\n#negocioslocales #emprendedoreschile #maule #resenasgoogle #atencionalcliente",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Copia y pega",
+      "title": "Te dejaron\n*1 estrella.*",
+      "size": 120,
+      "bubble": [
+        {
+          "text": "⭐ Nunca más."
+        },
+        {
+          "me": true,
+          "text": "¡Eso es mentira!"
+        },
+        {
+          "seen": "Y eso lo leen todos los que vienen después."
+        }
+      ]
+    },
+    {
+      "type": "chat",
+      "ok": false,
+      "title": "Le respondiste a él. *Pero te leyeron todos.*",
+      "name": "Rodrigo P.",
+      "avatar": "R",
+      "via": "Google · Reseña de 1 ⭐",
+      "msgs": [
+        {
+          "text": "Esperé 40 minutos por un café y nadie me pescó. Nunca más."
+        },
+        {
+          "me": true,
+          "text": "Si hubiera visto que estábamos llenos, entendería. Hacemos lo que podemos."
+        }
+      ],
+      "note": "Defenderte espanta al que lee."
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 1 · SI TIENE RAZÓN",
+      "title": "Agradece, reconoce *y cuenta qué cambiaste.*",
+      "name": "Rodrigo P.",
+      "avatar": "R",
+      "via": "Google · Reseña de 1 ⭐",
+      "msgs": [
+        {
+          "text": "Esperé 40 minutos por un café y nadie me pescó. Nunca más."
+        },
+        {
+          "me": true,
+          "text": "Rodrigo, tienes razón: 40 minutos es mucho. Ya sumamos a alguien en la hora punta. ¿Vuelves? El café va por nosotros ☕"
+        }
+      ],
+      "note": "Corto, sin excusas y con un cambio."
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 2 · SI NO FUE ASÍ",
+      "title": "Calma en público. *Los detalles, en privado.*",
+      "name": "Marcela T.",
+      "avatar": "M",
+      "via": "Google · Reseña de 1 ⭐",
+      "msgs": [
+        {
+          "text": "Me cobraron de más y nadie me dio una explicación."
+        },
+        {
+          "me": true,
+          "text": "Hola, Marcela. Lo revisamos y no encontramos ese cobro. Escríbenos al WhatsApp con tu boleta y lo vemos juntos 🙏"
+        }
+      ],
+      "note": "Nunca le digas «mentirosa»."
+    },
+    {
+      "type": "chat",
+      "ok": true,
+      "label": "✓ RESPUESTA 3 · SOLO LA ESTRELLA",
+      "title": "Te dejan 1 estrella *sin decir nada.*",
+      "name": "Felipe A.",
+      "avatar": "F",
+      "via": "Google · Reseña de 1 ⭐",
+      "msgs": [
+        {
+          "text": "⭐"
+        },
+        {
+          "me": true,
+          "text": "Hola, Felipe. Nos quedamos con la duda 😕 ¿Nos cuentas qué pasó? Queremos arreglarlo."
+        }
+      ],
+      "note": "Pregunta, sin ponerte a la defensiva."
+    },
+    {
+      "type": "steps",
+      "tag": "Antes de responder",
+      "title": "Una mala reseña se responde *con estas 3 reglas:*",
+      "items": [
+        {
+          "t": "Espera a estar tranquilo",
+          "d": "Si respondes en caliente, se nota. Unas horas no le hacen mal a nadie."
+        },
+        {
+          "t": "Escribe para el que lee después",
+          "d": "La reseña ya está. Tu respuesta decide si el próximo cliente igual va."
+        },
+        {
+          "t": "Saca la discusión a privado",
+          "d": "WhatsApp o teléfono. En Google, solo la parte amable."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo.",
+      "body": "La próxima estrella mala no te va a pillar en caliente: abre este carrusel y copia.",
+      "buttons": [
+        "🔖 Guardar las 3 respuestas"
+      ],
+      "sticker": {
+        "e": "⭐",
+        "size": 250,
+        "r": 12,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

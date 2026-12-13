@@ -42,3 +42,10 @@
 - 2026-12-11 · Carrusel (así… o así, Navidad) · En diciembre entra gente nueva: 3 momentos para que vuelva en enero
 - 2026-12-12 · Carrusel (capa por capa) · Arreglemos un anuncio de Meta: de «¡Visítanos! Somos los mejores» a uno que trae mensajes
 - 2026-12-13 · Carrusel (quiz ¿qué tipo de local eres?) · El secreto mejor guardado, el que grita ofertas o el que desapareció
+- 2026-12-14 · Carrusel (capturas de chat) · Te dejaron 1 estrella en Google: 3 respuestas para copiar (y la que no debes mandar)
+- 2026-12-15 · Carrusel (historia de marca) · Historia de marca: Pret A Manger no quiso tarjeta de puntos y dejó que su equipo regalara cafés
+- 2026-12-16 · Carrusel (mito vs realidad) · Mito vs. realidad: 4 cosas que crees de los anuncios en Meta y te queman plata
+- 2026-12-17 · Carrusel (laboratorio de prompts con Labi (copiar y pegar)) · Tu saludo de fin de año sin sonar a tarjeta genérica: 3 prompts (post, carrusel del año y mensaje a clientes fieles)
+- 2026-12-18 · Carrusel (sigue la línea (Navidad)) · Sigue la línea: el 23 de diciembre alguien busca un regalo de último minuto (5 paradas para que te encuentre)
+- 2026-12-19 · Carrusel (red flags con Labi) · Labi revisa tus historias: 5 red flags en las historias de Instagram de tu local
+- 2026-12-20 · Carrusel (test sí/no) · Test: ¿tus clientes vuelven o solo pasan? 5 preguntas para saberlo

@@ -1,0 +1,66 @@
+{
+  "fecha": "2026-12-16",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "13:00",
+  "tema": "Mito vs. realidad: 4 cosas que crees de los anuncios en Meta y te queman plata",
+  "pilar": "Publicidad en Meta sin quemar plata",
+  "formato": "mito vs realidad",
+  "fondo": "liso",
+  "caption": "«Yo probé los anuncios de Meta y no sirven.» Muchas veces el problema no fue Meta: fue lo que creíamos. 🔥\n\nMostrarle tu anuncio a gente que nunca va a pasar por tu comuna, apagarlo a los dos días o medir el éxito en likes son formas muy comunes de perder plata sin darse cuenta.\n\nEn el carrusel van 4 mitos con lo que pasa de verdad y qué hacer en cada caso.\n\n¿Cuál de los 4 te tocó vivir? Cuéntame abajo. 👇\n\n#negocioslocales #emprendedoreschile #maule #metaads #publicidaddigital",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Mito vs. realidad",
+      "title": "4 cosas que crees de Meta *y te queman plata*",
+      "size": 108,
+      "img": "img_portada.jpg",
+      "imgTop": 40
+    },
+    {
+      "type": "mito",
+      "n": 1,
+      "mito": "«Mientras más gente lo vea, mejor»",
+      "real": "Te sirve la gente que *puede llegar a tu local.*",
+      "extra": "Si tu local está en Molina, alguien de Arica que ve tu anuncio es plata perdida. Elige la zona donde vive tu cliente."
+    },
+    {
+      "type": "mito",
+      "n": 2,
+      "mito": "«Hay que gastar harto para que funcione»",
+      "real": "Parte chico y *mira qué pasa.*",
+      "extra": "Prueba una semana con un monto que no te duela. Si trae mensajes, sube. Si no, cambia el anuncio antes de poner más plata."
+    },
+    {
+      "type": "mito",
+      "n": 3,
+      "mito": "«Si no funcionó en 2 días, no sirve»",
+      "real": "Los primeros días Meta *todavía está aprendiendo.*",
+      "extra": "Necesita unos días para encontrar a quién mostrárselo. Si cambias todo a cada rato, lo obligas a partir de cero."
+    },
+    {
+      "type": "mito",
+      "n": 4,
+      "mito": "«Los likes del anuncio son el resultado»",
+      "real": "El resultado está *en tu caja.*",
+      "extra": "Cuenta cuántos te escribieron, reservaron o llegaron. Y pregunta en el mesón: «¿cómo nos conociste?»."
+    },
+    {
+      "type": "cta",
+      "dark": true,
+      "title": "¿Cuál seguías creyendo?",
+      "body": "Mándaselo a ese amigo que dice «yo probé Meta y no sirve».",
+      "buttons": [
+        "📩 Enviar al que dice que no sirve"
+      ],
+      "sticker": {
+        "e": "🔥",
+        "size": 230,
+        "r": -10,
+        "right": 120,
+        "bottom": 440
+      }
+    }
+  ]
+}

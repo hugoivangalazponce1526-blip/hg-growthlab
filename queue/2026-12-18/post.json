@@ -1,0 +1,152 @@
+{
+  "fecha": "2026-12-18",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "13:00",
+  "tema": "Sigue la línea: el 23 de diciembre alguien busca un regalo de último minuto (5 paradas para que te encuentre)",
+  "pilar": "Atraer clientes al local",
+  "formato": "sigue la línea (Navidad)",
+  "fondo": "puntos",
+  "caption": "Todos los años pasa lo mismo: el 23 de diciembre alguien se acuerda de que le falta un regalo. 🎁\n\nEsa persona no tiene tiempo de comparar mucho. Compra donde primero encuentra algo listo, con precio claro y alguien que le responda. Si tu local no aparece en ese camino, el regalo se compra en otra parte.\n\nSigue la línea del carrusel: son 5 paradas, desde que busca en Google hasta que se lleva la bolsa, con lo que tienes que revisar en cada una antes del lunes 21.\n\n¿En qué parada crees que pierdes más clientes? 👇\n\n#negocioslocales #emprendedoreschile #maule #navidad2026 #regalosdeultimominuto",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Sigue la línea →",
+      "title": "El 23 alguien busca *un regalo de último minuto.*",
+      "size": 100,
+      "img": "img_portada.jpg",
+      "imgTop": 40,
+      "route": {
+        "px": 850,
+        "py": 1150,
+        "yout": 1100,
+        "pin": false
+      },
+      "notes": [
+        {
+          "text": "¿Te encuentra\na ti? 5 paradas",
+          "x": 600,
+          "y": 730,
+          "size": 62,
+          "r": -4,
+          "color": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 1 de 5",
+      "place": "Google",
+      "title": "«Regalo cerca de mí.»",
+      "body": "Le quedan horas y busca algo **que pueda ir a buscar hoy.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Tu ficha de Google dice qué vendes y tu horario de fiestas?"
+      },
+      "route": {
+        "yin": 1100,
+        "px": 540,
+        "py": 1190,
+        "yout": 1040,
+        "label": "1"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 2 de 5",
+      "place": "Instagram",
+      "title": "Entra a ver si tienes algo listo.",
+      "body": "No quiere imaginar: quiere **ver opciones con precio.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Tienes una publicación fijada con 3 regalos y su precio?"
+      },
+      "route": {
+        "yin": 1040,
+        "px": 400,
+        "py": 1220,
+        "yout": 1180,
+        "label": "2"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 3 de 5",
+      "place": "WhatsApp",
+      "title": "«¿Lo tienen hoy?»",
+      "body": "Una pregunta corta. **El primero que responde, vende.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Tienes lista la respuesta a «¿lo tienen?» y «¿hasta qué hora?»?"
+      },
+      "route": {
+        "yin": 1180,
+        "px": 660,
+        "py": 1170,
+        "yout": 1080,
+        "label": "3"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 4 de 5",
+      "place": "La caja",
+      "title": "Paga apurado.",
+      "body": "Quiere salir rápido y **con el regalo listo para entregar.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Ofreces envolverlo, o al menos una bolsa y una tarjeta?"
+      },
+      "route": {
+        "yin": 1080,
+        "px": 440,
+        "py": 1230,
+        "yout": 1150,
+        "label": "4"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 5 de 5",
+      "place": "La bolsa",
+      "title": "Se lleva algo para volver.",
+      "body": "Una tarjeta con tu Instagram dentro de la bolsa: **la ve también el que recibe el regalo.**",
+      "box": {
+        "k": "Revisa",
+        "text": "¿Qué se lleva de tu local, además del regalo?"
+      },
+      "route": {
+        "yin": 1150,
+        "px": 620,
+        "py": 1180,
+        "yout": 1210,
+        "label": "5"
+      }
+    },
+    {
+      "type": "ruta",
+      "end": true,
+      "stop": "Llegada",
+      "place": "Navidad",
+      "title": "Regalo entregado. *Y tú, en su lista.*",
+      "items": [
+        "Ficha de Google con horario de fiestas",
+        "Regalos con precio a la vista",
+        "Respuesta rápida en WhatsApp",
+        "Envoltorio listo en la caja",
+        "Tarjeta dentro de la bolsa"
+      ],
+      "box": {
+        "k": "🔖 Guárdalo",
+        "text": "Y revisa tus 5 paradas antes del lunes 21."
+      },
+      "route": {
+        "yin": 1210,
+        "px": 900,
+        "py": 1270,
+        "label": "★"
+      }
+    }
+  ]
+}

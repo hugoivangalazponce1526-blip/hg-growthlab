@@ -1,0 +1,113 @@
+{
+  "fecha": "2026-12-20",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "13:00",
+  "tema": "Test: ¿tus clientes vuelven o solo pasan? 5 preguntas para saberlo",
+  "pilar": "Que el cliente vuelva",
+  "formato": "test sí/no",
+  "fondo": "puntos",
+  "caption": "Diciembre trae harta gente. La pregunta es cuánta vuelve en enero. 🔁\n\nUn cliente que vuelve no es suerte: es que lo conoces, tienes cómo avisarle algo y te das cuenta cuando deja de venir. Si no tienes nada de eso, dependes de que se acuerde de ti solo.\n\nHaz el test con tu local: 5 preguntas de sí o no, sin trampa. Al final está qué significa tu puntaje y por dónde partir.\n\n¿Cuántos «sí» sacaste? Déjalo en los comentarios. 👇\n\n#negocioslocales #emprendedoreschile #maule #fidelizacion #clientesfieles",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Test de 5 preguntas",
+      "title": "¿Tus clientes vuelven… *o solo pasan?*",
+      "size": 128,
+      "sub": "Hazlo pensando en tu local.",
+      "stickers": [
+        {
+          "e": "🔁",
+          "x": 620,
+          "y": 1000,
+          "size": 220,
+          "r": 10
+        },
+        {
+          "e": "🚪",
+          "x": 850,
+          "y": 1170,
+          "size": 120,
+          "r": -10
+        }
+      ],
+      "notes": [
+        {
+          "text": "5 sí o no.\nsin trampa 😉",
+          "x": 110,
+          "y": 1000,
+          "size": 66,
+          "r": -5,
+          "color": "#8F6F22"
+        }
+      ]
+    },
+    {
+      "type": "test",
+      "n": 1,
+      "q": "¿Sabes el nombre de *tus 10 clientes* más fieles?",
+      "hint": "Si no lo sabes tú,\n¿lo sabe alguien de tu equipo?"
+    },
+    {
+      "type": "test",
+      "n": 2,
+      "q": "¿Tienes cómo *avisarles algo* sin pagar anuncios?",
+      "hint": "Una lista de WhatsApp,\nun grupo, un correo."
+    },
+    {
+      "type": "test",
+      "n": 3,
+      "q": "¿Te darías cuenta si uno *deja de venir?*",
+      "hint": "El que venía todos los sábados\ny lleva un mes sin aparecer."
+    },
+    {
+      "type": "test",
+      "n": 4,
+      "q": "¿Hay algo que *solo reciben* los que vuelven?",
+      "hint": "Un extra, un saludo, un precio.\nAlgo que el nuevo todavía no tiene."
+    },
+    {
+      "type": "test",
+      "n": 5,
+      "q": "¿Este año le preguntaste a un cliente *qué cambiaría?*",
+      "hint": "No con una encuesta larga:\nen persona, en el mesón."
+    },
+    {
+      "type": "score",
+      "title": "¿Cuántos *«sí»* sacaste?",
+      "rows": [
+        {
+          "k": "5",
+          "t": "Tus clientes vuelven por algo.",
+          "d": "Anota qué haces y no lo sueltes en enero."
+        },
+        {
+          "k": "3-4",
+          "t": "Vas bien, pero hay suerte.",
+          "d": "Cada «no» es un cliente que se puede ir sin que te enteres."
+        },
+        {
+          "k": "0-2",
+          "t": "Tus clientes solo pasan.",
+          "d": "Parte por la pregunta 1 esta semana: anota 10 nombres."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y hazlo *de nuevo en marzo.*",
+      "body": "Repite el test cuando termine el verano y compara cuántos «sí» sumaste.",
+      "buttons": [
+        "🔖 Guardar el test"
+      ],
+      "sticker": {
+        "e": "✅",
+        "size": 210,
+        "r": 10,
+        "right": 120,
+        "bottom": 430
+      }
+    }
+  ]
+}

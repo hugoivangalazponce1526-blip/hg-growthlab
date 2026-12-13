@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-12-19",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-13T13:30:00-03:00",
+  "hora": "20:30",
+  "tema": "Labi revisa tus historias: 5 red flags en las historias de Instagram de tu local",
+  "pilar": "Instagram que vende",
+  "formato": "red flags con Labi",
+  "caption": "Subes historias todos los días y nadie te escribe. Puede que no sea falta de seguidores. 🚩\n\nLas historias son donde la gente que ya te sigue decide si hoy pasa por tu local. Pero si solo apareces cuando hay promo, si la letra no se lee o si nunca dices dónde estás, la gente las salta sin pensarlo.\n\nLabi revisó las 5 red flags más comunes y cómo se arregla cada una.\n\n¿Cuántas 🚩 tienen tus historias? Sé honesto en los comentarios. 😅\n\n#negocioslocales #emprendedoreschile #molina #historiasdeinstagram #instagramparanegocios",
+  "slides": [
+    {
+      "type": "cover",
+      "dark": true,
+      "tag": "Labi revisa tus historias",
+      "title": "Subes historias todos los días. *¿Y nadie escribe?*",
+      "size": 104,
+      "sub": "5 red flags que hacen que te salten.",
+      "labi": {
+        "pose": "preocupado",
+        "w": 440,
+        "right": 50,
+        "bottom": 50,
+        "card": true
+      },
+      "stickers": [
+        {
+          "e": "🚩",
+          "x": 110,
+          "y": 1000,
+          "size": 200,
+          "r": -12
+        },
+        {
+          "e": "👆",
+          "x": 370,
+          "y": 1130,
+          "size": 120,
+          "r": 10
+        }
+      ]
+    },
+    {
+      "type": "flag",
+      "n": 1,
+      "title": "Solo apareces cuando hay promo",
+      "body": "Si cada historia es para vender, **la gente aprende a saltarte.**",
+      "fix": "Mezcla: lo que pasa hoy en el local, tu equipo, un cliente contento. La promo, de vez en cuando."
+    },
+    {
+      "type": "flag",
+      "n": 2,
+      "title": "Letra chica sobre una foto oscura",
+      "body": "Una historia dura segundos. **Si cuesta leerla, se salta.**",
+      "fix": "Pocas palabras, letra grande y sobre una parte lisa de la foto."
+    },
+    {
+      "type": "flag",
+      "n": 3,
+      "title": "Nunca dices dónde ni hasta qué hora",
+      "body": "Le dio hambre con tu historia… **y no sabe si hoy abres.**",
+      "fix": "Usa el sticker de ubicación y escribe el horario de hoy."
+    },
+    {
+      "type": "flag",
+      "n": 4,
+      "title": "Cero preguntas, cero encuestas",
+      "body": "Si no le preguntas nada, **no te contesta nada.**",
+      "fix": "Una encuesta simple: «¿dulce o salado?». Las respuestas te dicen qué publicar."
+    },
+    {
+      "type": "flag",
+      "n": 5,
+      "title": "Lo mejor desaparece en 24 horas",
+      "body": "El que entra mañana a tu perfil **no ve nada de lo bueno.**",
+      "fix": "Guárdalo en destacadas: carta, precios, cómo llegar y reseñas."
+    },
+    {
+      "type": "cta",
+      "title": "¿Cuántas 🚩 tienen tus historias?",
+      "body": "**0** → vas muy bien.\n**1 o 2** → arréglalas esta semana.\n**3 o más** → mañana parte por la 1.",
+      "buttons": [
+        "📩 Mándaselo al que solo sube promos"
+      ],
+      "labi": {
+        "pose": "saludo",
+        "expresion": "guino",
+        "w": 270,
+        "right": 70,
+        "y": 650
+      }
+    }
+  ]
+}
