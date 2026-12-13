@@ -4,20 +4,20 @@
   "estado": "pendiente",
   "generado": "2026-12-13T13:30:00-03:00",
   "hora": "20:30",
-  "tema": "Labi revisa tus historias: 5 red flags en las historias de Instagram de tu local",
-  "pilar": "Instagram que vende",
-  "formato": "red flags con Labi",
-  "caption": "Subes historias todos los días y nadie te escribe. Puede que no sea falta de seguidores. 🚩\n\nLas historias son donde la gente que ya te sigue decide si hoy pasa por tu local. Pero si solo apareces cuando hay promo, si la letra no se lee o si nunca dices dónde estás, la gente las salta sin pensarlo.\n\nLabi revisó las 5 red flags más comunes y cómo se arregla cada una.\n\n¿Cuántas 🚩 tienen tus historias? Sé honesto en los comentarios. 😅\n\n#negocioslocales #emprendedoreschile #molina #historiasdeinstagram #instagramparanegocios",
+  "tema": "Oferta web: 5 señales de que tu local ya necesita página web (y qué incluye una web HG desde $80.000)",
+  "pilar": "Oferta · Páginas web",
+  "formato": "red flags con Labi (oferta)",
+  "caption": "¿Le respondes el horario a cada cliente por WhatsApp, uno por uno? Eso lo podría hacer una web sola. 🌐\n\nRevisa las 5 señales del carrusel: si tu local tiene dos o más, no tener página ya te está costando clientes. En HG hacemos webs para negocios locales desde $80.000: página profesional para el celular, tu perfil de Google ordenado y botón directo a tu WhatsApp. Puedes ver una de ejemplo en hg-growthlab.cl.\n\n📩 Escríbeme WEB por DM o al WhatsApp +56 9 6593 4996 y te cuento cómo quedaría la tuya.\n\n#negocioslocales #emprendedoreschile #molina #paginasweb #marketingdigital",
   "slides": [
     {
       "type": "cover",
       "dark": true,
-      "tag": "Labi revisa tus historias",
-      "title": "Subes historias todos los días. *¿Y nadie escribe?*",
-      "size": 104,
-      "sub": "5 red flags que hacen que te salten.",
+      "tag": "Labi revisa tu local",
+      "title": "5 señales de que tu local *ya necesita web.*",
+      "size": 108,
+      "sub": "Y qué incluye una web HG.",
       "labi": {
-        "pose": "preocupado",
+        "pose": "explicar",
         "w": 440,
         "right": 50,
         "bottom": 50,
@@ -32,7 +32,7 @@
           "r": -12
         },
         {
-          "e": "👆",
+          "e": "🌐",
           "x": 370,
           "y": 1130,
           "size": 120,
@@ -43,44 +43,64 @@
     {
       "type": "flag",
       "n": 1,
-      "title": "Solo apareces cuando hay promo",
-      "body": "Si cada historia es para vender, **la gente aprende a saltarte.**",
-      "fix": "Mezcla: lo que pasa hoy en el local, tu equipo, un cliente contento. La promo, de vez en cuando."
+      "title": "Te preguntan lo mismo todo el día",
+      "body": "Horario, carta, precios, dirección… **por WhatsApp, uno por uno.**",
+      "fix": "Una web responde eso sola, a cualquier hora."
     },
     {
       "type": "flag",
       "n": 2,
-      "title": "Letra chica sobre una foto oscura",
-      "body": "Una historia dura segundos. **Si cuesta leerla, se salta.**",
-      "fix": "Pocas palabras, letra grande y sobre una parte lisa de la foto."
+      "title": "Tu carta es una foto borrosa",
+      "body": "Si para ver tus precios hay que hacer zoom, **muchos ni preguntan.**",
+      "fix": "Carta y precios claros, que se leen bien en el celular."
     },
     {
       "type": "flag",
       "n": 3,
-      "title": "Nunca dices dónde ni hasta qué hora",
-      "body": "Le dio hambre con tu historia… **y no sabe si hoy abres.**",
-      "fix": "Usa el sticker de ubicación y escribe el horario de hoy."
+      "title": "Te buscan en Google y aparece otro",
+      "body": "El local de al lado **sale con fotos, horario y página.** Tú, no.",
+      "fix": "Web y ficha de Google ordenada para aparecer en el mapa."
     },
     {
       "type": "flag",
       "n": 4,
-      "title": "Cero preguntas, cero encuestas",
-      "body": "Si no le preguntas nada, **no te contesta nada.**",
-      "fix": "Una encuesta simple: «¿dulce o salado?». Las respuestas te dicen qué publicar."
+      "title": "Todo depende de Instagram",
+      "body": "Si mañana tienes un problema con tu cuenta, **¿dónde te encuentran?**",
+      "fix": "Una web es tuya y no depende de ningún algoritmo."
     },
     {
       "type": "flag",
       "n": 5,
-      "title": "Lo mejor desaparece en 24 horas",
-      "body": "El que entra mañana a tu perfil **no ve nada de lo bueno.**",
-      "fix": "Guárdalo en destacadas: carta, precios, cómo llegar y reseñas."
+      "title": "Para escribirte hay que buscar tu número",
+      "body": "Le dieron ganas… **y se aburrió buscando cómo contactarte.**",
+      "fix": "Un botón directo a tu WhatsApp en toda la página."
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Web HG · desde $80.000",
+      "title": "Qué incluye *tu web HG:*",
+      "items": [
+        {
+          "t": "Página profesional para el celular",
+          "d": "Ahí es donde más te miran: que se vea bien y se entienda al tiro."
+        },
+        {
+          "t": "Tu perfil de Google ordenado",
+          "d": "Para aparecer en el mapa con fotos, horario y dirección."
+        },
+        {
+          "t": "Botón directo a tu WhatsApp",
+          "d": "Un toque y el cliente ya te está escribiendo."
+        }
+      ]
     },
     {
       "type": "cta",
-      "title": "¿Cuántas 🚩 tienen tus historias?",
-      "body": "**0** → vas muy bien.\n**1 o 2** → arréglalas esta semana.\n**3 o más** → mañana parte por la 1.",
+      "title": "¿Tu local tiene *2 o más señales?*",
+      "body": "Escríbeme **WEB** por DM y te cuento cómo quedaría la tuya.\nMira una de ejemplo en **hg-growthlab.cl**.",
       "buttons": [
-        "📩 Mándaselo al que solo sube promos"
+        "📩 Escríbeme WEB por DM"
       ],
       "labi": {
         "pose": "saludo",

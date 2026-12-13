@@ -191,3 +191,10 @@ Otros formatos virales para ir probando (crear el tipo de slide si hace falta): 
 ### Formatos nuevos del motor (semana del 7-dic-2026)
 - `tipo {letter, emoji, title, rows:[{k, t, c}], kicker, label, r, hint}`: tarjeta de resultado de un quiz «¿qué tipo de local eres?». `title` admite `*…*` (va en serif cursiva dorada). En `rows`, `c: "g"` = pastilla dorada (superpoder), `c: "w"` = roja (punto ciego), sin `c` = negra (acción de la semana). `r` = rotación de la tarjeta (por defecto -1).
 - Las preguntas del quiz se arman con `choose` (con `tag` «Pregunta N de 3» y opciones A/B/C).
+
+## 5. Venta (desde 11-12-2026)
+Hugo cambió la estrategia: además de educar, hay que empezar a traer clientes. Esta sección reemplaza la antigua regla de «cero venta directa».
+- **2 de los 6 educativos de la semana** cierran con un CTA suave a un servicio de HG ligado al tema, con palabra clave por DM: `WEB` (páginas web para locales, desde $80.000), `ADS` (gestión de Meta Ads, desde $120.000/mes más el presupuesto publicitario que el cliente paga aparte), `BOT` (chatbots y automatización con IA), `AGENDA` (HG Agenda, reservas para barberías, ~$10.000/mes), `SISTEMA` (sistemas o apps a medida) o `AUDITORIA` (auditoría gratis de 10 min a su Instagram/Google). Los demás educativos mantienen su pedido de guardar/enviar.
+- **Sábado = carrusel de OFERTA:** presenta UN servicio de HG en formato útil (qué incluye, cómo funciona, señales de que lo necesitas), con beneficios concretos, precio si aplica y cierre con palabra clave + WhatsApp +56 9 6593 4996. Rotar el servicio cada semana (ver historial.md). Su formato cuenta en la regla de formatos distintos.
+- En los captions con CTA, terminar con la palabra clave y el WhatsApp +56 9 6593 4996. Urgencia solo si es real. No usar clientes reales como caso sin autorización de Hugo.
+- En historial.md: marcar `[CTA: PALABRA]` y `[OFERTA: SERVICIO]`.
