@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-17",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-13T13:30:00-03:00",
   "hora": "20:30",
   "tema": "Tu saludo de fin de año sin sonar a tarjeta genérica: 3 prompts (post, carrusel del año y mensaje a clientes fieles)",
@@ -91,5 +91,8 @@
         "bottom": 460
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-17T20:23:19-03:00",
+  "permalink": "https://www.instagram.com/p/DhEWYRhofWr/",
+  "musica_sugerida": "All I Want for Christmas Is You – Mariah Carey"
 }
