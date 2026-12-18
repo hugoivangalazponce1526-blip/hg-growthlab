@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-18",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-13T13:30:00-03:00",
   "hora": "13:00",
   "tema": "Sigue la línea: el 23 de diciembre alguien busca un regalo de último minuto (5 paradas para que te encuentre)",
@@ -148,5 +148,8 @@
         "label": "★"
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-18T12:53:24-03:00",
+  "permalink": "https://www.instagram.com/p/DhGHrTKFH-M/",
+  "musica_sugerida": "All I Want for Christmas Is You – Mariah Carey"
 }
