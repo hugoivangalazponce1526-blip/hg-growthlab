@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-19",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-13T13:30:00-03:00",
   "hora": "20:30",
   "tema": "Oferta web: 5 señales de que tu local ya necesita página web (y qué incluye una web HG desde $80.000)",
@@ -110,5 +110,8 @@
         "y": 650
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-19T20:23:29-03:00",
+  "permalink": "https://www.instagram.com/p/DhJf_LdHRRc/",
+  "musica_sugerida": "On Top of the World – Imagine Dragons"
 }
