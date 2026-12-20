@@ -1,0 +1,78 @@
+{
+  "fecha": "2026-12-25",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "13:00",
+  "tema": "La IA es como un practicante nuevo: rinde si le explicas bien (4 reglas para pedirle cosas)",
+  "pilar": "IA para tu negocio",
+  "formato": "clásico (metáfora + resaltado)",
+  "caption": "Le pediste a la IA «hazme un post» y te salió algo genérico. No es que sea mala: no te conoce. 🤖\n\nPiensa en la IA como un practicante nuevo en tu local. Si le dices «atiende», hace cualquier cosa. Si le explicas quién eres, qué necesitas y le muestras un ejemplo, rinde de verdad. Y igual revisas lo que hizo antes de publicarlo.\n\nEn el carrusel van las 4 reglas, con un ejemplo de cómo pedirlo mal y cómo pedirlo bien.\n\n¿Quieres un bot que conteste tu WhatsApp a cualquier hora? Escríbeme BOT por DM o al WhatsApp +56 9 6593 4996.\n\n#negocioslocales #emprendedoreschile #molina #inteligenciaartificial #chatgpt",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "IA para tu local",
+      "title": "La IA es como *un practicante nuevo.*",
+      "size": 118,
+      "img": "img_portada.jpg",
+      "imgTop": 150
+    },
+    {
+      "type": "point",
+      "title": "Si no le explicas nada,\n==hace cualquier cosa.==",
+      "body": "Le pides «hazme un post» y te entrega algo **genérico, largo y sin gracia.**\nNo es que sea mala: **no te conoce.**"
+    },
+    {
+      "type": "vs",
+      "title": "Lo mismo, *pedido de dos formas*",
+      "noLabel": "COMO JEFE APURADO",
+      "no": "«Escríbeme un post para mi local.»",
+      "siLabel": "COMO BUEN JEFE",
+      "si": "«Tengo una barbería en Molina. Escribe un post corto para avisar que el sábado atendemos hasta las 20 h. **Tono cercano.**»"
+    },
+    {
+      "type": "point",
+      "num": "01",
+      "title": "Dile *quién eres*",
+      "body": "Tipo de local, comuna y quién es tu cliente.\n**Sin contexto, inventa.**"
+    },
+    {
+      "type": "point",
+      "num": "02",
+      "title": "Dile *qué necesitas exactamente*",
+      "body": "Un post, una respuesta, un cartel.\nCon el largo y **el tono que quieres.**"
+    },
+    {
+      "type": "point",
+      "num": "03",
+      "title": "Muéstrale *un ejemplo*",
+      "body": "Pega un texto tuyo que te guste.\n**Así aprende tu forma de hablar.**"
+    },
+    {
+      "type": "point",
+      "num": "04",
+      "title": "Revisa *antes de publicar*",
+      "body": "Un practicante se equivoca. La IA también.\n**Tú tienes la última palabra.**"
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "Nunca fue la IA.\nFue ==cómo le explicaste.=="
+    },
+    {
+      "type": "cta",
+      "title": "¿Y si el practicante *contestara tu WhatsApp?*",
+      "body": "Armamos bots con IA que responden lo que más te preguntan, a cualquier hora.\nEscríbeme **BOT** por DM.",
+      "buttons": [
+        "📩 Escríbeme BOT por DM"
+      ],
+      "sticker": {
+        "e": "🤖",
+        "size": 180,
+        "r": -8,
+        "right": 120,
+        "bottom": 400
+      }
+    }
+  ]
+}

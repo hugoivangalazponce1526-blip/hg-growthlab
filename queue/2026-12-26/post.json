@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-26",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "20:30",
+  "tema": "Oferta auditoría gratis: ¿tu local pasaría una revisión de 10 minutos? (test de 5 preguntas + qué revisamos)",
+  "pilar": "Oferta · Auditoría gratis",
+  "formato": "test sí/no (oferta)",
+  "fondo": "puntos",
+  "caption": "Tu local puede tener un buen producto y aun así perder clientes en Instagram o Google sin que te enteres. 🔍\n\nHaz el test del carrusel: 5 preguntas de sí o no sobre tu bio, tu ficha de Google, tus publicaciones, cómo respondes y qué tan fácil es escribirte. Cada «no» es una fuga.\n\nSi quieres una segunda mirada, te hacemos una auditoría gratis de 10 minutos: revisamos contigo tu Instagram, tu ficha de Google y cómo te escriben tus clientes, y te decimos qué arreglar primero.\n\n📩 Escríbeme AUDITORIA por DM o al WhatsApp +56 9 6593 4996.\n\n#negocioslocales #emprendedoreschile #maule #auditoriadigital #instagramparanegocios",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Auditoría gratis · Labi 🔍",
+      "title": "¿Tu local pasaría *una revisión de 10 minutos?*",
+      "size": 100,
+      "labi": {
+        "pose": "explicar",
+        "w": 430,
+        "right": 60,
+        "bottom": 30
+      },
+      "stickers": [
+        {
+          "e": "🔍",
+          "x": 150,
+          "y": 830,
+          "size": 200,
+          "r": -10
+        }
+      ],
+      "notes": [
+        {
+          "text": "5 preguntas.\nsé honesto 😅",
+          "x": 110,
+          "y": 1090,
+          "size": 66,
+          "r": -4,
+          "color": "#8F6F22"
+        }
+      ]
+    },
+    {
+      "type": "test",
+      "n": 1,
+      "q": "¿Tu bio dice *qué vendes, dónde y cómo pedir?*",
+      "hint": "Si alguien entra por primera vez,\n¿lo entiende en 3 segundos?"
+    },
+    {
+      "type": "test",
+      "n": 2,
+      "q": "¿Apareces en Google Maps *con horario y fotos reales?*",
+      "hint": "Búscate desde otro celular,\ncomo si fueras cliente."
+    },
+    {
+      "type": "test",
+      "n": 3,
+      "q": "¿Tus últimas publicaciones *muestran gente?*",
+      "hint": "Tú, tu equipo o tus clientes.\nNo solo productos."
+    },
+    {
+      "type": "test",
+      "n": 4,
+      "q": "¿Respondes mensajes y reseñas *el mismo día?*",
+      "hint": "Incluidas las reseñas malas."
+    },
+    {
+      "type": "test",
+      "n": 5,
+      "q": "¿Está claro *cómo escribirte o reservar?*",
+      "hint": "Un botón, un link o un número\na la vista."
+    },
+    {
+      "type": "score",
+      "title": "¿Cuántos *«sí»* sacaste?",
+      "rows": [
+        {
+          "k": "5",
+          "t": "Tu vitrina está ordenada.",
+          "d": "Igual vale una segunda mirada para vender más."
+        },
+        {
+          "k": "3-4",
+          "t": "Vas bien, pero hay fugas.",
+          "d": "Cada «no» es un cliente que se va sin que te enteres."
+        },
+        {
+          "k": "0-2",
+          "t": "Tu vitrina está apagada.",
+          "d": "Parte por la 1 y la 2: son gratis y rápidas."
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Auditoría gratis · 10 min",
+      "title": "Qué revisamos *contigo:*",
+      "items": [
+        {
+          "t": "Tu perfil de Instagram",
+          "d": "Bio, foto, destacadas y tus últimas publicaciones."
+        },
+        {
+          "t": "Tu ficha de Google",
+          "d": "Horario, fotos, reseñas y si apareces cuando te buscan."
+        },
+        {
+          "t": "Cómo te escriben",
+          "d": "WhatsApp, botones y cuánto demoras en responder."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Te lo revisamos *gratis.*",
+      "body": "Escríbeme **AUDITORIA** por DM y agendamos 10 minutos.\nTe vas con lo que conviene arreglar primero.",
+      "buttons": [
+        "📩 Escríbeme AUDITORIA por DM"
+      ],
+      "labi": {
+        "pose": "saludo",
+        "expresion": "guino",
+        "w": 270,
+        "right": 70,
+        "y": 650
+      }
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-21",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "13:00",
+  "tema": "Lo que te preguntaron en diciembre es tu contenido de enero: plantillas para anotar y publicar",
+  "pilar": "Instagram que vende",
+  "formato": "notas del celular (copiar y pegar)",
+  "fondo": "liso",
+  "caption": "«¿Hacen despacho?» «¿Hasta qué hora abren?» Si te lo preguntaron en diciembre, ya tienes con qué publicar en enero. 📝\n\nCada pregunta que te repiten por WhatsApp o en el mesón es una duda que muchos otros tienen y no se atreven a escribir. Respóndela en público y ahorras mensajes, de paso le das al próximo cliente una razón para venir.\n\nEn el carrusel van las plantillas: la lista para anotar, el texto para la publicación, la idea para historias y cómo ordenarlo en destacadas.\n\n¿Cuál es la pregunta que más te hicieron este mes? 👇\n\n#negocioslocales #emprendedoreschile #molina #contenidoparainstagram #instagramparanegocios",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Copia y pega",
+      "title": "Lo que te preguntaron en diciembre *es tu contenido de enero.*",
+      "size": 96,
+      "notepad": {
+        "head": "Preguntas de diciembre 📝",
+        "date": "Anótalas hoy",
+        "lines": [
+          "¿Hacen despacho?",
+          "¿Tienen sin azúcar?",
+          "¿Hasta qué hora abren?",
+          "¿Cuánto sale la grande?"
+        ],
+        "check": true,
+        "copy": false,
+        "x": 190,
+        "y": 860,
+        "w": 700,
+        "r": -3
+      }
+    },
+    {
+      "type": "point",
+      "title": "Cada pregunta que te repiten\n==es una publicación pendiente.==",
+      "body": "Si una persona te la hizo por WhatsApp, **muchas más la pensaron y no escribieron.**\nAnótalas antes de que se te olviden."
+    },
+    {
+      "type": "nota",
+      "num": "1 de 4",
+      "kicker": "La lista",
+      "title": "Anota *todo lo que te preguntaron.*",
+      "note": {
+        "head": "Preguntas de diciembre",
+        "date": "Revisa chats y comentarios",
+        "lines": [
+          "1. ________________",
+          "2. ________________",
+          "3. ________________",
+          "4. ________________",
+          "5. ________________"
+        ],
+        "copy": false
+      },
+      "hint": "Revisa tus chats de WhatsApp\ny los comentarios."
+    },
+    {
+      "type": "nota",
+      "num": "2 de 4",
+      "kicker": "Para publicar",
+      "title": "Convierte una pregunta *en publicación.*",
+      "note": {
+        "head": "Plantilla de post",
+        "lines": [
+          "*«¿[la pregunta]?»* 🤔",
+          "Nos lo preguntan harto, así que te cuento:",
+          "[la respuesta en 2 líneas]",
+          "¿Tienes otra duda? Escríbenos 📲"
+        ]
+      },
+      "hint": "Una pregunta por publicación.\nCon una foto real."
+    },
+    {
+      "type": "nota",
+      "num": "3 de 4",
+      "kicker": "Para historias",
+      "title": "O conviértela *en encuesta.*",
+      "note": {
+        "head": "Historia con sticker",
+        "lines": [
+          "Historia 1: «¿Sabías que [dato]?»",
+          "Sticker de encuesta: Sí / No",
+          "Historia 2: la respuesta con una foto"
+        ],
+        "check": true,
+        "copy": false
+      },
+      "hint": "La gente responde\ny se queda mirando."
+    },
+    {
+      "type": "nota",
+      "num": "4 de 4",
+      "kicker": "Para destacadas",
+      "title": "Junta las respuestas *en un solo lugar.*",
+      "note": {
+        "head": "Destacada: Preguntas",
+        "lines": [
+          "Horario y dirección",
+          "Precios y tamaños",
+          "Despacho y formas de pago",
+          "Cómo encargar"
+        ],
+        "check": true,
+        "copy": false
+      },
+      "hint": "Así el próximo cliente\nya no tiene que preguntar."
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "No te falta inspiración.\n*Te falta anotar.*"
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y anota *tus 5 preguntas hoy.*",
+      "body": "En enero vas a tener publicaciones para todo el mes, sacadas de tus propios clientes.",
+      "buttons": [
+        "🔖 Guardar las plantillas"
+      ],
+      "sticker": {
+        "e": "📝",
+        "size": 240,
+        "r": -8,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

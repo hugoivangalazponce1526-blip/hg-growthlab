@@ -1,0 +1,125 @@
+{
+  "fecha": "2026-12-22",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "20:30",
+  "tema": "Historia de marca: el vaso rojo de Starbucks, la señal que anuncia que llegó la temporada",
+  "pilar": "Atraer clientes al local",
+  "formato": "historia de marca",
+  "fondo": "liso",
+  "caption": "Hay gente que cuenta los días para que una cafetería cambie el color de sus vasos. En serio. ☕\n\nStarbucks lanzó su primer vaso de fiestas en 1997 (y no era rojo). Desde 1999 es rojo, y con los años se volvió la señal de que empezó la temporada: hay cuentas regresivas en internet y la gente le saca foto. Hasta en 2015 un vaso rojo liso armó polémica.\n\nLo que puedes copiar: tu local también puede tener una señal que avise «ya llegó». Y el verano también es temporada.\n\n¿Cuál sería la señal de temporada de tu local? 👇\n\n#negocioslocales #emprendedoreschile #maule #historiasdemarca #marketinglocal",
+  "slides": [
+    {
+      "type": "cover",
+      "serif": true,
+      "tag": "Historia de marca",
+      "title": "El vaso que *anuncia la Navidad.*",
+      "size": 118,
+      "img": "img_portada.jpg",
+      "imgTop": 60
+    },
+    {
+      "type": "story",
+      "num": "01",
+      "kicker": "El comienzo",
+      "title": "1997: el primer vaso *de fiestas.*",
+      "body": "Starbucks lanzó su primer vaso navideño en **1997**.\nY no era rojo: venía en **magenta y otros tonos joya.**",
+      "sticker": {
+        "e": "☕",
+        "size": 220,
+        "r": 8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "02",
+      "kicker": "El color",
+      "title": "1999: *se vuelve rojo.*",
+      "body": "Dos años después, el vaso pasa a ser **rojo**.\nLo repiten temporada tras temporada y se vuelve **tradición.**",
+      "sticker": {
+        "e": "🔴",
+        "size": 200,
+        "r": -8,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "03",
+      "kicker": "La señal",
+      "title": "Cuando aparece, *empezó la temporada.*",
+      "size": 108,
+      "body": "La propia marca dice que la vuelta de sus vasos **marca la llegada de las fiestas.**\nLlegan junto con las bebidas de temporada.",
+      "sticker": {
+        "e": "🗓️",
+        "size": 210,
+        "r": 10,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "04",
+      "kicker": "La espera",
+      "title": "Hay gente que *cuenta los días.*",
+      "body": "Existen **cuentas regresivas en internet** para el día en que llegan los vasos rojos.\nY la foto del vaso **se comparte sola.**",
+      "sticker": {
+        "e": "📸",
+        "size": 210,
+        "r": -6,
+        "bottom": 120
+      }
+    },
+    {
+      "type": "story",
+      "num": "05",
+      "kicker": "La polémica",
+      "title": "2015: un vaso rojo liso *y todos opinando.*",
+      "size": 104,
+      "body": "Ese año salió **sin dibujos** y se armó una polémica en redes.\nHasta la pelea fue **sobre el vaso.**",
+      "sticker": {
+        "e": "🤯",
+        "size": 200,
+        "r": 8,
+        "bottom": 110
+      }
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Lo que puedes copiar",
+      "title": "Tu local también puede *avisar que llegó la temporada:*",
+      "items": [
+        {
+          "t": "Elige tu señal",
+          "d": "Un vaso, una caja, un cartel o un producto que solo aparece en esa época."
+        },
+        {
+          "t": "Repítela cada año",
+          "d": "La primera vez es un detalle. La quinta, ya es tradición."
+        },
+        {
+          "t": "Que dé ganas de sacarle foto",
+          "d": "Si se ve bien en una foto, tus clientes la publican por ti."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces un local que necesita *su vaso rojo?*",
+      "body": "Mándale esta historia. El verano también es temporada: helados, mote con huesillo, la terraza abierta.",
+      "buttons": [
+        "📩 Enviársela a alguien con local"
+      ],
+      "sticker": {
+        "e": "☕",
+        "size": 210,
+        "r": -10,
+        "right": 110,
+        "bottom": 420
+      }
+    }
+  ]
+}

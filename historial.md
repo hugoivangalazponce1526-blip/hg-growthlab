@@ -49,3 +49,10 @@
 - 2026-12-18 · Carrusel (sigue la línea (Navidad)) · Sigue la línea: el 23 de diciembre alguien busca un regalo de último minuto (5 paradas para que te encuentre) [CTA: AUDITORIA]
 - 2026-12-19 · Carrusel (red flags con Labi (oferta)) · Oferta web: 5 señales de que tu local ya necesita página web (y qué incluye una web HG desde $80.000) [OFERTA: WEB]
 - 2026-12-20 · Carrusel (test sí/no) · Test: ¿tus clientes vuelven o solo pasan? 5 preguntas para saberlo
+- 2026-12-21 · Carrusel (notas del celular (copiar y pegar)) · Lo que te preguntaron en diciembre es tu contenido de enero: plantillas para anotar y publicar
+- 2026-12-22 · Carrusel (historia de marca) · Historia de marca: el vaso rojo de Starbucks, la señal que anuncia que llegó la temporada
+- 2026-12-23 · Carrusel (elige tu plan (A/B/C)) · Enero viene lento: ¿pagas anuncios en Meta o no? Plan A, B o C según tu bolsillo [CTA: ADS]
+- 2026-12-24 · Carrusel (así… o así (comparación con guion)) · El 26 vienen a cambiar regalos: 3 momentos para que ese cliente vuelva (así… o así)
+- 2026-12-25 · Carrusel (clásico (metáfora + resaltado)) · La IA es como un practicante nuevo: rinde si le explicas bien (4 reglas para pedirle cosas) [CTA: BOT]
+- 2026-12-26 · Carrusel (test sí/no (oferta)) · Oferta auditoría gratis: ¿tu local pasaría una revisión de 10 minutos? (test de 5 preguntas + qué revisamos) [OFERTA: AUDITORIA]
+- 2026-12-27 · Carrusel (cuenta regresiva (fin de año)) · Cuenta regresiva: faltan 4 días para 2027, una tarea por día para partir enero con clientes

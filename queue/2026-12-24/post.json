@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-24",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "20:30",
+  "tema": "El 26 vienen a cambiar regalos: 3 momentos para que ese cliente vuelva (así… o así)",
+  "pilar": "Que el cliente vuelva",
+  "formato": "así… o así (comparación con guion)",
+  "fondo": "liso",
+  "caption": "El que viene a cambiar un regalo no te eligió: se lo regalaron. Y aun así puede volverse tu cliente. 🎁\n\nEl 26 de diciembre muchos locales se llenan de cambios, y con apuro es fácil atender con cara de trámite. Pero esa persona te está conociendo por primera vez: cómo la recibes, qué haces si no trae boleta y cómo la despides decide si vuelve.\n\nEn el carrusel van los 3 momentos, contados así… o así, y lo que conviene dejar listo antes de abrir.\n\n¿Cómo manejas los cambios sin boleta en tu local? 👇\n\n#negocioslocales #emprendedoreschile #molina #atencionalcliente #clientesfieles",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Así… o así",
+      "title": "El 26 llegan\n*los cambios.*",
+      "size": 112,
+      "bubble": [
+        {
+          "text": "Vengo a cambiar…"
+        },
+        {
+          "me": true,
+          "text": "¡Claro! Pasa 🙌"
+        },
+        {
+          "seen": "Ahí puede empezar un cliente nuevo."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "title": "No te compró a ti.\n==Pero ahora te conoce.==",
+      "body": "El que viene a cambiar un regalo **nunca te eligió**: se lo regalaron.\nEn 5 minutos decides si vuelve."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 1",
+      "place": "Cuando llega",
+      "title": "La bienvenida",
+      "no": [
+        "—¿Trae boleta?"
+      ],
+      "si": [
+        "—¡Hola! ¿Te regalaron algo de acá? Veamos qué te sirve más."
+      ],
+      "note": "Primero la bienvenida, después el trámite."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 2",
+      "place": "Si no trae boleta",
+      "title": "El problema",
+      "no": [
+        "—Sin boleta no se puede."
+      ],
+      "si": [
+        "—No te preocupes, lo revisamos. Si es de acá, buscamos cómo solucionarlo."
+      ],
+      "note": "Ten tu regla clara, pero dila con buena cara."
+    },
+    {
+      "type": "guion",
+      "scene": "Momento 3",
+      "place": "Cuando se va",
+      "title": "La despedida",
+      "no": [
+        "—Listo. Chao."
+      ],
+      "si": [
+        "—Ahora que nos conoces, te dejo nuestro Instagram. ¡Vuelve cuando quieras!"
+      ],
+      "note": "Que se lleve una razón para volver."
+    },
+    {
+      "type": "steps",
+      "tag": "Antes del 26",
+      "title": "Deja esto listo *antes de abrir:*",
+      "items": [
+        {
+          "t": "Tu regla de cambios, clara",
+          "d": "Plazo y condiciones escritos en un cartel o en la boleta."
+        },
+        {
+          "t": "Un plan para el que no trae boleta",
+          "d": "Decide hoy qué haces. Así no improvisas con la fila esperando."
+        },
+        {
+          "t": "Algo que se lleve",
+          "d": "Una tarjeta con tu Instagram o un vale para su próxima visita."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "¿Conoces a alguien que *va a atender cambios el 26?*",
+      "body": "Mándaselo hoy. Un cambio bien atendido puede ser un cliente para todo el año.",
+      "buttons": [
+        "📩 Mándaselo a quien atiende un local"
+      ],
+      "sticker": {
+        "e": "🎁",
+        "size": 230,
+        "r": -10,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

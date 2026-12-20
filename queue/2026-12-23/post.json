@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-23",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "13:00",
+  "tema": "Enero viene lento: ¿pagas anuncios en Meta o no? Plan A, B o C según tu bolsillo",
+  "pilar": "Publicidad en Meta sin quemar plata",
+  "formato": "elige tu plan (A/B/C)",
+  "fondo": "liso",
+  "caption": "En enero muchos locales apagan todo y en febrero se preguntan por qué nadie llega. 📉\n\nNo necesitas gastar harto para no desaparecer. Sin presupuesto puedes mover a los clientes que ya tienes; con un monto chico, un solo anuncio bien apuntado a tu comuna; y con un monto mensual, una campaña que trabaje todo el mes. En el carrusel está cada plan, paso a paso.\n\n¿Prefieres que lo administremos por ti? Escríbeme ADS por DM o al WhatsApp +56 9 6593 4996.\n\n#negocioslocales #emprendedoreschile #maule #metaads #publicidaddigital",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Elige tu plan",
+      "title": "Enero viene lento. *¿Pagas anuncios o no?*",
+      "size": 104,
+      "img": "img_portada.jpg",
+      "imgTop": 150
+    },
+    {
+      "type": "choose",
+      "title": "¿Cuánto puedes *poner en enero?*",
+      "options": [
+        {
+          "k": "A",
+          "t": "Nada",
+          "d": "Sin anuncios, pero con movimiento"
+        },
+        {
+          "k": "B",
+          "t": "Un monto chico",
+          "d": "Un solo anuncio, bien apuntado"
+        },
+        {
+          "k": "C",
+          "t": "Un monto mensual",
+          "d": "Una campaña que trabaje todo el mes"
+        }
+      ],
+      "center": true
+    },
+    {
+      "type": "plan",
+      "letter": "A",
+      "time": "Sin presupuesto",
+      "title": "Mueve *lo que ya tienes.*",
+      "items": [
+        "Escríbeles a tus clientes de diciembre con algo nuevo de enero.",
+        "Publica 3 veces por semana con fotos reales del local.",
+        "Pide reseñas en Google a los clientes contentos."
+      ],
+      "box": {
+        "k": "Ojo",
+        "text": "Gratis no significa sin trabajo: pones tiempo en vez de plata."
+      }
+    },
+    {
+      "type": "plan",
+      "letter": "B",
+      "time": "Un monto chico",
+      "title": "Un anuncio, *bien apuntado.*",
+      "items": [
+        "Elige tu producto más pedido y una foto real.",
+        "Muéstralo solo a gente de tu comuna.",
+        "Pon el botón «Enviar mensaje» y responde rápido."
+      ],
+      "box": {
+        "k": "Ojo",
+        "text": "Déjalo correr al menos una semana antes de cambiarlo."
+      }
+    },
+    {
+      "type": "plan",
+      "letter": "C",
+      "time": "Un monto mensual",
+      "title": "Una campaña *que trabaje todo el mes.*",
+      "items": [
+        "Un anuncio para que te conozca gente nueva de tu zona.",
+        "Otro para volver a mostrarte a quien ya te vio o te escribió.",
+        "Revisa cada semana cuántos mensajes y visitas trae."
+      ],
+      "box": {
+        "k": "Por qué funciona",
+        "text": "Uno siembra y el otro cosecha. Así no dependes de la suerte."
+      }
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "El error: *apagar todo en enero.*",
+      "body": "Si desapareces en enero, en febrero **partes de cero.**\nAunque sea con el plan A, que te sigan viendo."
+    },
+    {
+      "type": "cta",
+      "title": "¿Plan C, pero sin tiempo *para armarlo?*",
+      "body": "Lo administramos por ti desde **$120.000/mes** (el presupuesto del anuncio va aparte).\nEscríbeme **ADS** por DM.",
+      "buttons": [
+        "📩 Escríbeme ADS por DM"
+      ],
+      "sticker": {
+        "e": "📈",
+        "size": 230,
+        "r": -10,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}

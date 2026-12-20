@@ -1,0 +1,110 @@
+{
+  "fecha": "2026-12-27",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-20T19:35:00-03:00",
+  "hora": "13:00",
+  "tema": "Cuenta regresiva: faltan 4 días para 2027, una tarea por día para partir enero con clientes",
+  "pilar": "Atraer clientes al local",
+  "formato": "cuenta regresiva (fin de año)",
+  "fondo": "puntos",
+  "caption": "Enero no se improvisa el 2 de enero. Esta semana tienes 4 días para dejarlo encaminado. 🗓️\n\nUna tarea corta por día: el lunes ordenas tu ficha de Google, el martes pides 5 reseñas a clientes de diciembre, el miércoles armas tu primera promo de enero y el jueves… descansas. En serio.\n\nCon eso partes el año con tu local visible, con reseñas frescas y con algo que contar la primera semana.\n\n¿Qué es lo primero que vas a hacer en tu local en 2027? 👇\n\n#negocioslocales #emprendedoreschile #molina #anonuevo #marketinglocal",
+  "slides": [
+    {
+      "type": "cover",
+      "dark": true,
+      "tag": "Cuenta regresiva",
+      "title": "Faltan *4 días* para 2027. ¿Partes enero con clientes?",
+      "size": 104,
+      "sub": "Una tarea por día. Nada más.",
+      "stickers": [
+        {
+          "e": "🗓️",
+          "x": 560,
+          "y": 960,
+          "size": 240,
+          "r": 8
+        },
+        {
+          "e": "🥂",
+          "x": 820,
+          "y": 1130,
+          "size": 140,
+          "r": -10
+        }
+      ]
+    },
+    {
+      "type": "semana",
+      "left": "4",
+      "unit": "DÍAS",
+      "kicker": "Lunes",
+      "range": "28 dic",
+      "title": "Ordena *tu ficha de Google.*",
+      "items": [
+        "Pon tu horario de enero",
+        "Sube 3 fotos nuevas de diciembre",
+        "Responde las reseñas pendientes"
+      ]
+    },
+    {
+      "type": "semana",
+      "left": "3",
+      "unit": "DÍAS",
+      "kicker": "Martes",
+      "range": "29 dic",
+      "title": "Pide *5 reseñas.*",
+      "items": [
+        "Elige 5 clientes que vinieron en diciembre",
+        "Mándales el link directo a tu ficha",
+        "Agradécele a cada uno por su nombre"
+      ]
+    },
+    {
+      "type": "semana",
+      "left": "2",
+      "unit": "DÍAS",
+      "kicker": "Miércoles",
+      "range": "30 dic",
+      "title": "Arma *tu primera promo de enero.*",
+      "items": [
+        "Elige la semana más lenta de enero",
+        "Dale una razón para venir: algo nuevo o un 2x1",
+        "Déjala escrita, lista para publicar"
+      ]
+    },
+    {
+      "type": "semana",
+      "left": "1",
+      "unit": "DÍA",
+      "kicker": "Jueves",
+      "range": "31 dic",
+      "title": "Descansa. *En serio.*",
+      "items": [
+        "Cierra temprano si puedes",
+        "Agradécele a tu equipo",
+        "Enero parte mejor con energía"
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Enero no se improvisa\n==el 2 de enero.==",
+      "body": "Tres tareas cortas esta semana y **partes el año con ventaja.**"
+    },
+    {
+      "type": "cta",
+      "title": "Guárdalo y marca *el lunes 28.*",
+      "body": "Una tarea por día. El jueves, a descansar.",
+      "buttons": [
+        "🔖 Guardar mi cuenta regresiva"
+      ],
+      "sticker": {
+        "e": "🥂",
+        "size": 240,
+        "r": -10,
+        "right": 120,
+        "bottom": 460
+      }
+    }
+  ]
+}
