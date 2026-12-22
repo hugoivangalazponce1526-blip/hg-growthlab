@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-22",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "20:30",
   "tema": "Historia de marca: el vaso rojo de Starbucks, la señal que anuncia que llegó la temporada",
@@ -121,5 +121,8 @@
         "bottom": 420
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-22T20:23:27-03:00",
+  "permalink": "https://www.instagram.com/p/DhROXYJob8U/",
+  "musica_sugerida": "It's Beginning to Look a Lot Like Christmas – Michael Bublé"
 }
