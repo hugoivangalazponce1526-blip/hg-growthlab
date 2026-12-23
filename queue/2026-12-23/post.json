@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-23",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "13:00",
   "tema": "Enero viene lento: ¿pagas anuncios en Meta o no? Plan A, B o C según tu bolsillo",
@@ -106,5 +106,8 @@
         "bottom": 460
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-23T12:53:26-03:00",
+  "permalink": "https://www.instagram.com/p/DhS_qJHIZCm/",
+  "musica_sugerida": "Don't Stop Me Now – Queen"
 }
