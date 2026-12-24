@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-24",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "20:30",
   "tema": "El 26 vienen a cambiar regalos: 3 momentos para que ese cliente vuelva (así… o así)",
@@ -106,5 +106,8 @@
         "bottom": 460
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-24T20:23:27-03:00",
+  "permalink": "https://www.instagram.com/p/DhWX80VnYde/",
+  "musica_sugerida": "You've Got a Friend in Me – Randy Newman"
 }
