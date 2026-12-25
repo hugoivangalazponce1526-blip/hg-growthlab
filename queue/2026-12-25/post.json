@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-25",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "13:00",
   "tema": "La IA es como un practicante nuevo: rinde si le explicas bien (4 reglas para pedirle cosas)",
@@ -74,5 +74,8 @@
         "bottom": 400
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-25T12:53:33-03:00",
+  "permalink": "https://www.instagram.com/p/DhYJQ0rIbDK/",
+  "musica_sugerida": "Harder, Better, Faster, Stronger – Daft Punk"
 }
