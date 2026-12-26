@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-26",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "20:30",
   "tema": "Oferta auditoría gratis: ¿tu local pasaría una revisión de 10 minutos? (test de 5 preguntas + qué revisamos)",
@@ -127,5 +127,8 @@
         "y": 650
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-26T20:23:30-03:00",
+  "permalink": "https://www.instagram.com/p/Dhbhi_lIe9e/",
+  "musica_sugerida": "Eye of the Tiger – Survivor"
 }
