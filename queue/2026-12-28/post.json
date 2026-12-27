@@ -1,0 +1,152 @@
+{
+  "fecha": "2026-12-28",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-27T10:40:00-03:00",
+  "hora": "13:00",
+  "tema": "Oferta HG Agenda: así reserva un cliente en tu barbería mientras tú sigues cortando (5 paradas)",
+  "pilar": "Oferta · HG Agenda",
+  "formato": "sigue la línea (oferta)",
+  "fondo": "puntos",
+  "caption": "Estás con la máquina en la mano y el celular vibra: «¿tienes hora hoy?». Contestas tarde y esa hora se la llevó otra barbería. ✂️\n\nCon HG Agenda tu barbería tiene su propia página de reservas: el cliente ve tus horas libres, elige barbero, servicio y hora, y le llega la confirmación por WhatsApp. Tú abres tu panel y ves el día armado, sin libreta ni chats perdidos. Todo por alrededor de $10.000 al mes.\n\nSigue la línea del carrusel y mira el recorrido completo.\n\n📩 Escríbeme AGENDA por DM o al WhatsApp +56 9 6593 4996 y te la muestro funcionando.\n\n#negocioslocales #emprendedoreschile #molina #barberiachile #reservasonline",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Oferta · HG Agenda",
+      "title": "Tu barbería reserva *mientras tú cortas.*",
+      "size": 104,
+      "img": "img_portada.jpg",
+      "imgTop": 60,
+      "route": {
+        "px": 850,
+        "py": 1150,
+        "yout": 1100,
+        "pin": false
+      },
+      "notes": [
+        {
+          "text": "Sigue la línea:\n5 paradas",
+          "x": 630,
+          "y": 590,
+          "size": 62,
+          "r": -4,
+          "color": "#1A1A1A"
+        }
+      ]
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 1 de 5",
+      "place": "Instagram",
+      "title": "Ve un corte y quiere hora.",
+      "body": "Toca el link de tu perfil y **ve tus horas libres al tiro.**",
+      "box": {
+        "k": "Con HG Agenda",
+        "text": "Tu barbería tiene su propia página de reservas, con tu nombre."
+      },
+      "route": {
+        "yin": 1100,
+        "px": 540,
+        "py": 1190,
+        "yout": 1040,
+        "label": "1"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 2 de 5",
+      "place": "Tu página",
+      "title": "Elige barbero, servicio y hora.",
+      "body": "Sin escribirte ni esperar respuesta. **Lo hace solo, hasta de noche.**",
+      "box": {
+        "k": "Con HG Agenda",
+        "text": "Solo ve las horas que de verdad tienes libres."
+      },
+      "route": {
+        "yin": 1040,
+        "px": 400,
+        "py": 1220,
+        "yout": 1180,
+        "label": "2"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 3 de 5",
+      "place": "WhatsApp",
+      "title": "Le llega la confirmación.",
+      "body": "Un aviso con **el día y la hora** de su corte.",
+      "box": {
+        "k": "Con HG Agenda",
+        "text": "Tú no mandas nada a mano: el aviso sale solo."
+      },
+      "route": {
+        "yin": 1180,
+        "px": 660,
+        "py": 1170,
+        "yout": 1080,
+        "label": "3"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 4 de 5",
+      "place": "Tu panel",
+      "title": "Tú ves el día armado.",
+      "body": "Abres el panel y **ves quién viene y a qué hora.**",
+      "box": {
+        "k": "Con HG Agenda",
+        "text": "Cada barbero tiene su panel con su propia agenda."
+      },
+      "route": {
+        "yin": 1080,
+        "px": 440,
+        "py": 1230,
+        "yout": 1150,
+        "label": "4"
+      }
+    },
+    {
+      "type": "ruta",
+      "stop": "Parada 5 de 5",
+      "place": "La silla",
+      "title": "Llega a su hora.",
+      "body": "Se sienta y **tú no soltaste la máquina en ningún momento.**",
+      "box": {
+        "k": "Mientras tanto",
+        "text": "El próximo cliente ya está reservando solo."
+      },
+      "route": {
+        "yin": 1150,
+        "px": 620,
+        "py": 1180,
+        "yout": 1210,
+        "label": "5"
+      }
+    },
+    {
+      "type": "ruta",
+      "end": true,
+      "stop": "Llegada",
+      "place": "Tu barbería",
+      "title": "Agenda ordenada. *Tú, cortando.*",
+      "items": [
+        "Página de reservas con tu nombre",
+        "Horas libres a la vista, de día y de noche",
+        "Confirmación por WhatsApp",
+        "Un panel para cada barbero",
+        "Alrededor de $10.000 al mes"
+      ],
+      "box": {
+        "k": "📩 HG Agenda",
+        "text": "Escríbeme AGENDA por DM y te la muestro funcionando."
+      },
+      "route": {
+        "yin": 1210,
+        "px": 900,
+        "py": 1270,
+        "label": "★"
+      }
+    }
+  ]
+}

@@ -56,3 +56,6 @@
 - 2026-12-25 · Carrusel (clásico (metáfora + resaltado)) · La IA es como un practicante nuevo: rinde si le explicas bien (4 reglas para pedirle cosas) [CTA: BOT]
 - 2026-12-26 · Carrusel (test sí/no (oferta)) · Oferta auditoría gratis: ¿tu local pasaría una revisión de 10 minutos? (test de 5 preguntas + qué revisamos) [OFERTA: AUDITORIA]
 - 2026-12-27 · Carrusel (cuenta regresiva (fin de año)) · Cuenta regresiva: faltan 4 días para 2027, una tarea por día para partir enero con clientes
+- 2026-12-28 · Carrusel (sigue la línea, oferta) · Oferta HG Agenda: así reserva un cliente en tu barbería mientras tú sigues cortando (5 paradas) [OFERTA: AGENDA]
+- 2026-12-30 · Carrusel (laboratorio de prompts con Labi, copiar y pegar) · Pídele a ChatGPT tus respuestas rápidas de WhatsApp: 3 prompts y cómo dejarlas guardadas [CTA: BOT]
+- 2027-01-01 · Carrusel (mito vs realidad, oferta) · Oferta web de año nuevo: 4 mitos que te dejan sin página web en 2027 (y qué incluye una web HG desde $80.000) [OFERTA: WEB]

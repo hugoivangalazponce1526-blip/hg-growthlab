@@ -1,0 +1,115 @@
+{
+  "fecha": "2026-12-30",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-27T10:40:00-03:00",
+  "hora": "13:00",
+  "tema": "Pídele a ChatGPT tus respuestas rápidas de WhatsApp: 3 prompts y cómo dejarlas guardadas",
+  "pilar": "IA para tu negocio",
+  "formato": "laboratorio de prompts con Labi (copiar y pegar)",
+  "fondo": "liso",
+  "caption": "Si escribes la dirección y el horario 20 veces al día, no te falta tiempo: te falta una respuesta guardada. 💬\n\nWhatsApp Business tiene respuestas rápidas: guardas un mensaje con un atajo y lo mandas escribiendo «/». En el carrusel van 3 prompts para que ChatGPT te las escriba (las preguntas de siempre, los precios y el «¿todavía atienden?» fuera de horario) y cómo dejarlas guardadas.\n\nY si quieres que tu WhatsApp conteste solo, incluso cuando estás atendiendo, eso lo armamos nosotros.\n\n📩 Escríbeme BOT por DM o al WhatsApp +56 9 6593 4996.\n\n#negocioslocales #emprendedoreschile #maule #whatsappbusiness #inteligenciaartificial",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Laboratorio de Labi 🧪",
+      "title": "Deja de escribir *la dirección 20 veces al día.*",
+      "size": 100,
+      "labi": {
+        "pose": "apuntar",
+        "expresion": "feliz",
+        "w": 430,
+        "right": 60,
+        "bottom": 30
+      },
+      "stickers": [
+        {
+          "e": "💬",
+          "x": 150,
+          "y": 820,
+          "size": 200,
+          "r": -10
+        }
+      ],
+      "notes": [
+        {
+          "text": "3 prompts\npara copiar 👇",
+          "x": 110,
+          "y": 1090,
+          "size": 66,
+          "r": -4,
+          "color": "#8F6F22"
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "title": "Te preguntan lo mismo todo el día.\n==Respóndelo una sola vez.==",
+      "body": "La IA te escribe las respuestas y **WhatsApp Business te las guarda.**\nCopia, rellena los [corchetes] y pega."
+    },
+    {
+      "type": "prompt",
+      "icon": "📍",
+      "title": "1 · Las preguntas de siempre",
+      "body": "Dirección, horario y cómo llegar:",
+      "prompt": "Tengo un [tipo de local] en [comuna], en [dirección]. Atiendo de [horario]. Escríbeme 3 respuestas cortas de WhatsApp: dirección con una referencia para llegar, horario y si hay estacionamiento: [sí/no]. Tono cercano, con un emoji como máximo.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "💲",
+      "title": "2 · El «¿precio?»",
+      "body": "Para que no te escriban y desaparezcan:",
+      "prompt": "Vendo [3 productos con su precio]. Escribe una respuesta de WhatsApp de máximo 4 líneas que dé los precios, recomiende el más pedido y termine con una pregunta para seguir la conversación.",
+      "center": true
+    },
+    {
+      "type": "prompt",
+      "icon": "🌙",
+      "title": "3 · Fuera de horario",
+      "body": "Para el que escribe cuando ya cerraste:",
+      "prompt": "Escribe un mensaje corto para clientes que me escriben fuera de horario. Abro de [horario]. Que diga cuándo respondo, que deje su pedido o pregunta y que suene amable, no a contestadora.",
+      "center": true
+    },
+    {
+      "type": "steps",
+      "tag": "Déjalas guardadas",
+      "title": "En WhatsApp Business, *se guardan así:*",
+      "items": [
+        {
+          "t": "Herramientas para la empresa",
+          "d": "Entra en Ajustes y busca «Respuestas rápidas»."
+        },
+        {
+          "t": "Pega el texto y ponle un atajo",
+          "d": "Algo corto y fácil, como «direccion» o «precios»."
+        },
+        {
+          "t": "En el chat, escribe «/»",
+          "d": "Te aparecen tus respuestas: eliges una y la mandas."
+        }
+      ]
+    },
+    {
+      "type": "point",
+      "dark": true,
+      "title": "Respuestas rápidas te ahorran tiempo.\n*Un bot te ahorra estar ahí.*",
+      "body": "Responde solo, de día o de noche, mientras tú atiendes."
+    },
+    {
+      "type": "cta",
+      "title": "¿Quieres que *tu WhatsApp conteste solo?*",
+      "body": "Chatbots con IA para locales:\nresponden preguntas,\ntoman pedidos y te avisan.\nEscríbeme **BOT** por DM.",
+      "buttons": [
+        "📩 Escríbeme BOT por DM"
+      ],
+      "sticker": {
+        "e": "🤖",
+        "size": 200,
+        "r": -8,
+        "right": 120,
+        "bottom": 440
+      }
+    }
+  ]
+}

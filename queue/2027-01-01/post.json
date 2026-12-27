@@ -1,0 +1,85 @@
+{
+  "fecha": "2027-01-01",
+  "estilo": "claro",
+  "estado": "pendiente",
+  "generado": "2026-12-27T10:40:00-03:00",
+  "hora": "13:00",
+  "tema": "Oferta web de año nuevo: 4 mitos que te dejan sin página web en 2027 (y qué incluye una web HG desde $80.000)",
+  "pilar": "Oferta · Página web",
+  "formato": "mito vs realidad (oferta)",
+  "fondo": "liso",
+  "caption": "¡Feliz 2027! 🥂 Si este año quieres que te encuentren en Google, partamos por sacarnos 4 ideas de la cabeza.\n\n«Con Instagram me basta», «es carísima», «nadie entra a webs» y «es un cacho mantenerla» son las razones más comunes para no tener página. En el carrusel va qué pasa de verdad con cada una.\n\nEn HG hacemos webs para negocios locales desde $80.000: página profesional para el celular, tu perfil de Google ordenado y botón directo a tu WhatsApp. Puedes ver una de ejemplo en hg-growthlab.cl.\n\n📩 Escríbeme WEB por DM o al WhatsApp +56 9 6593 4996 y te mando la propuesta.\n\n#negocioslocales #emprendedoreschile #molina #paginasweb #añonuevo",
+  "slides": [
+    {
+      "type": "cover",
+      "tag": "Mito vs. realidad · 2027",
+      "title": "4 mitos que te dejan *sin página web este año.*",
+      "size": 104,
+      "img": "img_portada.jpg",
+      "imgTop": 60
+    },
+    {
+      "type": "mito",
+      "n": 1,
+      "mito": "«Con Instagram me basta»",
+      "real": "Instagram es prestado. *Tu web es tuya.*",
+      "extra": "Si baja tu alcance o pierdes la cuenta, tu web sigue ahí con tu carta, tu horario y tu WhatsApp."
+    },
+    {
+      "type": "mito",
+      "n": 2,
+      "mito": "«Una página web es carísima»",
+      "real": "Una web para tu local *parte en $80.000.*",
+      "extra": "Un local no necesita una web gigante: con lo que vendes, dónde estás y cómo te escriben, ya trabaja por ti."
+    },
+    {
+      "type": "mito",
+      "n": 3,
+      "mito": "«Hoy nadie entra a páginas web»",
+      "real": "Te buscan *en Google.*",
+      "extra": "Cuando alguien busca «barbería en Molina» o «sushi cerca», Google muestra fichas y páginas. Si no estás, aparece tu competencia."
+    },
+    {
+      "type": "mito",
+      "n": 4,
+      "mito": "«Es un cacho mantenerla»",
+      "real": "Se arma una vez *y casi no se toca.*",
+      "extra": "Una web de local no es un diario: la actualizas cuando cambias precios, carta u horario. Nada más."
+    },
+    {
+      "type": "steps",
+      "dark": true,
+      "tag": "Web HG · desde $80.000",
+      "title": "Qué incluye *tu web HG:*",
+      "items": [
+        {
+          "t": "Página profesional para el celular",
+          "d": "Ahí es donde más te miran: que se vea bien y se entienda al tiro."
+        },
+        {
+          "t": "Tu perfil de Google ordenado",
+          "d": "Para aparecer en el mapa con fotos, horario y dirección."
+        },
+        {
+          "t": "Botón directo a tu WhatsApp",
+          "d": "Un toque y el cliente ya te está escribiendo."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "title": "Que 2027 te encuentre *en Google.*",
+      "body": "Escríbeme **WEB** por DM y te mando la propuesta para tu local.\nMira una de ejemplo en **hg-growthlab.cl**.",
+      "buttons": [
+        "📩 Escríbeme WEB por DM"
+      ],
+      "sticker": {
+        "e": "🥂",
+        "size": 210,
+        "r": -10,
+        "right": 120,
+        "bottom": 440
+      }
+    }
+  ]
+}
