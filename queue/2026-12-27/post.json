@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-27",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-20T19:35:00-03:00",
   "hora": "13:00",
   "tema": "Cuenta regresiva: faltan 4 días para 2027, una tarea por día para partir enero con clientes",
@@ -106,5 +106,8 @@
         "bottom": 460
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-27T12:53:37-03:00",
+  "permalink": "https://www.instagram.com/p/DhdS3PdlM52/",
+  "musica_sugerida": "The Final Countdown – Europe"
 }
