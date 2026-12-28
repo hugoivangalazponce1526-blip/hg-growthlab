@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-28",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-27T10:40:00-03:00",
   "hora": "13:00",
   "tema": "Oferta HG Agenda: así reserva un cliente en tu barbería mientras tú sigues cortando (5 paradas)",
@@ -148,5 +148,8 @@
         "label": "★"
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-28T12:53:26-03:00",
+  "permalink": "https://www.instagram.com/p/Dhf3oZjlL39/",
+  "musica_sugerida": "Sharp Dressed Man – ZZ Top"
 }
