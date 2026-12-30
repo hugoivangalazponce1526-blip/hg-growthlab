@@ -1,7 +1,7 @@
 {
   "fecha": "2026-12-30",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-27T10:40:00-03:00",
   "hora": "13:00",
   "tema": "Pídele a ChatGPT tus respuestas rápidas de WhatsApp: 3 prompts y cómo dejarlas guardadas",
@@ -111,5 +111,8 @@
         "bottom": 440
       }
     }
-  ]
+  ],
+  "publicado_en": "2026-12-30T12:53:16-03:00",
+  "permalink": "https://www.instagram.com/p/DhlBNfBlFf_/",
+  "musica_sugerida": "Call Me Maybe – Carly Rae Jepsen"
 }
