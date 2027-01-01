@@ -1,7 +1,7 @@
 {
   "fecha": "2027-01-01",
   "estilo": "claro",
-  "estado": "pendiente",
+  "estado": "publicado",
   "generado": "2026-12-27T10:40:00-03:00",
   "hora": "13:00",
   "tema": "Oferta web de año nuevo: 4 mitos que te dejan sin página web en 2027 (y qué incluye una web HG desde $80.000)",
@@ -81,5 +81,8 @@
         "bottom": 440
       }
     }
-  ]
+  ],
+  "publicado_en": "2027-01-01T12:53:27-03:00",
+  "permalink": "https://www.instagram.com/p/DhqK0MRFJFD/",
+  "musica_sugerida": "Happy New Year – ABBA"
 }
